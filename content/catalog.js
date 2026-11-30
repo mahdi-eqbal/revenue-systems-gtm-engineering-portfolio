@@ -102,6 +102,16 @@ window.PORTFOLIO = {
       evidence: 'https://github.com/mahdi-eqbal/revenue-systems-gtm-engineering-portfolio/blob/main/projects/kajabi-email-automation/README.md',
       video: 'https://youtu.be/pZIc1UYPD8c', accent: 'violet'
     }
+    {
+      id: 'okum-validation', number: '10', category: 'Reliability / n8n Observability', title: 'When n8n says success but the output carries an error',
+      description: 'An independent synthetic validation of how an n8n monitoring product handles hard failures, HTTP 401 responses, and caught errors that continue downstream.',
+      problem: 'A successful workflow status can hide an error-shaped node output, so reliable monitoring must inspect node data and downstream execution.',
+      built: ['Three isolated synthetic test workflows', 'Read-only n8n executions API inspection', 'Compared workflow status, node error metadata, regular output, and downstream markers', 'Documented maintainer response and retest limits without claiming a confirmed UI classification'],
+      tools: ['n8n','REST API','JavaScript','Synthetic Testing','Observability'],
+      repo: 'https://github.com/mahdi-eqbal/revenue-systems-gtm-engineering-portfolio/blob/main/case-studies/okum-n8n-caught-error-detection.md',
+      evidence: 'https://github.com/mahdi-eqbal/revenue-systems-gtm-engineering-portfolio/blob/main/case-studies/okum-n8n-caught-error-detection.md#maintainer-response-and-retest',
+      video: null, accent: 'amber'
+    },
   ],
   videos: [
     { id: 'kajabi-overview', type: 'Illustrated project overview', duration: 'Short walkthrough', title: 'Kajabi lead capture and consent-based email automation', description: 'Narrated overview of a published Kajabi funnel, marketing-consent branch, contact tagging and a configured three-message nurture series. Illustrative graphics, not a screen recording.', video: 'https://youtu.be/pZIc1UYPD8c', thumb: 'https://i.ytimg.com/vi/pZIc1UYPD8c/hqdefault.jpg', related: 'Kajabi Email Automation' },
