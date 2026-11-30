@@ -27,6 +27,8 @@ Selected end-to-end implementations across CRM architecture, GTM automation, ope
 | [P01 — Zoho CRM Lead Intake](projects/zoho-crm-integration/README.md) | Estimate inquiries arrive from multiple sources with duplicates or missing data | Zoho CRM, Make, HighLevel, Google Sheets, Python | Verified Sandbox lead creation, duplicate-email handling and required-field validation |
 | [P02 — HighLevel AI Lead Qualification & Appointment Handoff](projects/p02-ai-lead-appointment/README.md) | Website chat replies do not guarantee a qualified CRM handoff or preserved opportunity after booking | HighLevel, Conversation AI, Live Chat, Workflows, Calendar API | Verified AI-to-CRM qualification, public booking contact reconciliation, same-opportunity rebooking, and cancellation-review task |
 
+| [Okum — Caught Error Detection Validation](case-studies/okum-n8n-caught-error-detection.md) | A green n8n execution can still carry an error-shaped node output | n8n, read-only Executions API, synthetic tests | Compared hard failure, HTTP 401, caught error output, and downstream execution; documented the retest limits |
+
 These are current selected implementations. The portfolio is not limited to these projects and will expand as additional Revenue Systems capabilities are implemented and validated.
 
 ---
