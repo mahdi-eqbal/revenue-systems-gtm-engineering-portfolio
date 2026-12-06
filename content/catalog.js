@@ -101,7 +101,7 @@ window.PORTFOLIO = {
       preview: './projects/kajabi-email-automation/demo.html',
       evidence: 'https://github.com/mahdi-eqbal/revenue-systems-gtm-engineering-portfolio/blob/main/projects/kajabi-email-automation/README.md',
       video: 'https://youtu.be/pZIc1UYPD8c', accent: 'violet'
-    }
+    },
     {
       id: 'okum-validation', number: '10', category: 'Reliability / n8n Observability', title: 'When n8n says success but the output carries an error',
       description: 'An independent synthetic validation of how an n8n monitoring product handles hard failures, HTTP 401 responses, and caught errors that continue downstream.',
@@ -111,6 +111,17 @@ window.PORTFOLIO = {
       repo: 'https://github.com/mahdi-eqbal/revenue-systems-gtm-engineering-portfolio/blob/main/case-studies/okum-n8n-caught-error-detection.md',
       evidence: 'https://github.com/mahdi-eqbal/revenue-systems-gtm-engineering-portfolio/blob/main/case-studies/okum-n8n-caught-error-detection.md#maintainer-response-and-retest',
       video: null, accent: 'amber'
+    },
+    {
+      id: 'lead-recovery-booking', number: '11', category: 'HighLevel / AI Lead Recovery',
+      title: 'Lead Recovery & Booking',
+      description: 'A consent-aware service-business prototype covering AI intake, self-service booking, estimate follow-up and CRM outcomes.',
+      problem: 'A booking, reply or repeated event needs a clear workflow decision so the team can avoid stale follow-up and duplicate opportunities.',
+      built: ['AI intake and human-review preview', 'Estimate and booking forms with controlled follow-up tests', 'Replay protection and local outcome verification'],
+      tools: ['HighLevel','Conversation AI','Workflows','PostgreSQL'],
+      repo: './projects/lead-recovery-booking/',
+      evidence: './projects/lead-recovery-booking/#evidence',
+      video: null, accent: 'violet'
     },
   ],
   videos: [
