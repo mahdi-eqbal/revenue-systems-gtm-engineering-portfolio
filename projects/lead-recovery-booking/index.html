@@ -3,66 +3,96 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A HighLevel prototype for consent-aware AI intake, self-service booking and estimate follow-up.">
-  <title>Lead Recovery &amp; Booking | Mahdi Eqbal</title>
+  <meta name="description" content="See how a HighLevel prototype captures quote requests, uses AI to ask intake questions, supports booking, and rechecks follow-up. Includes videos, guides, and test evidence.">
+  <meta property="og:title" content="AI Lead Recovery &amp; Booking | Mahdi Eqbal">
+  <meta property="og:description" content="A HighLevel case study on what happens to a quote request after it comes in.">
+  <meta property="og:image" content="https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/lead-recovery-booking/media/service-business.jpg">
+  <title>AI Lead Recovery &amp; Booking | Mahdi Eqbal</title>
   <link rel="canonical" href="https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/lead-recovery-booking/">
   <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../styles.css">
-  <style>
-    .case{max-width:1050px}
-    .case-head{padding:64px 0 36px}
-    .case h1{font-size:clamp(2.5rem,7vw,4.6rem);letter-spacing:-.06em;line-height:1.06;margin:.25em 0}
-    .case h2{font-size:clamp(1.6rem,4vw,2.15rem);margin:0 0 14px}
-    .case p,.case li,.case figcaption{color:var(--muted)}
-    .case section{padding:28px 0;border-top:1px solid var(--stroke-soft)}
-    .case ul{padding-left:22px}
-    .case .intro{max-width:65ch;font-size:1.12rem}
-    .case .back{display:inline-block;color:var(--accent);margin-bottom:20px}
-    .case .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
-    .case figure{margin:0;padding:15px;background:var(--panel);border:1px solid var(--stroke);border-radius:12px}
-    .case figure img{display:block;width:auto;max-width:100%;height:auto;max-height:360px;margin:auto;border-radius:6px}
-    .case figcaption{margin-top:12px;font-size:.92rem}
-    .case .status{color:var(--accent);font-weight:700}
-    .case .footer{min-height:65px}
-  </style>
+  <link rel="stylesheet" href="case.css">
 </head>
 <body>
-  <main class="case wrap">
+  <a class="skip" href="#main">Skip to content</a>
+  <main class="case wrap" id="main">
     <header class="case-head">
-      <a class="back" href="../../">← Back to portfolio</a>
-      <p class="status">HighLevel prototype for service businesses</p>
-      <h1>Lead Recovery &amp; Booking</h1>
-      <p class="intro">A service enquiry can arrive through a form or a conversation. This prototype explores how to capture the request and consent, help the customer book, and update follow-up when the customer takes action.</p>
-      <a class="btn primary" href="#evidence">Review test evidence</a>
+      <a class="case-link" href="../../">← Back to portfolio</a>
+      <p class="eyebrow">HighLevel case study · Service businesses</p>
+      <h1>AI Lead Recovery &amp; Booking</h1>
+      <p class="intro">A customer asks for a quote while the crew is on a job. This prototype records the request, asks a useful next question with AI, offers a booking, and rechecks follow-up when the customer replies or takes action.</p>
+      <div class="case-actions">
+        <a class="btn primary" href="#watch">Watch the walkthroughs</a>
+        <a class="btn" href="#evidence">Review test evidence</a>
+      </div>
     </header>
+
+    <section aria-labelledby="watch">
+      <h2 id="watch">Videos and guides</h2>
+      <div class="case-grid resources">
+        <article class="case-card">
+          <a class="poster" href="https://youtu.be/sS4sKWWhOnU" aria-label="Play the service-business walkthrough on YouTube"><img src="media/service-business.jpg" width="1280" height="720" alt=""><span aria-hidden="true">▶</span></a>
+          <h3>For service businesses</h3>
+          <p>See what happens when a customer requests a quote, chooses a time, or replies while the team is busy.</p>
+          <div class="case-actions"><a class="case-link" href="https://youtu.be/sS4sKWWhOnU">Watch on YouTube ↗</a><a class="case-link" href="guides/Lead-Recovery-Booking-Service-Business.pdf">Read the guide (PDF, 5 pages)</a></div>
+        </article>
+        <article class="case-card">
+          <a class="poster" href="https://youtu.be/IDbfLEw6QUw" aria-label="Play the agency walkthrough on YouTube"><img src="media/agency.jpg" width="1280" height="720" alt=""><span aria-hidden="true">▶</span></a>
+          <h3>For HighLevel agencies</h3>
+          <p>Review the workflow, consent choices, handoffs, and workload assumptions before adapting the setup for a client.</p>
+          <div class="case-actions"><a class="case-link" href="https://youtu.be/IDbfLEw6QUw">Watch on YouTube ↗</a><a class="case-link" href="guides/Lead-Recovery-Booking-Agency.pdf">Read the guide (PDF, 5 pages)</a></div>
+        </article>
+        <article class="case-card engineering">
+          <h3>For engineers and automation specialists</h3>
+          <p>Trace the event ledger, booking checks, replay test, and remaining integration boundaries.</p>
+          <div class="case-actions"><a class="case-link" href="guides/Lead-Recovery-Booking-Technical.pdf">Read the technical guide (PDF, 6 pages)</a><a class="case-link" href="https://github.com/mahdi-eqbal/revenue-systems-gtm-engineering-portfolio/tree/main/projects/lead-recovery-booking">View engineering notes on GitHub ↗</a></div>
+        </article>
+      </div>
+      <details class="case-short">
+        <summary>Play the 48-second overview</summary>
+        <video controls playsinline preload="none" src="media/short-overview.mp4" aria-label="Short AI Lead Recovery and Booking overview with English captions"></video>
+      </details>
+    </section>
+
     <section aria-labelledby="flow">
-      <h2 id="flow">From enquiry to follow-up</h2>
-      <ol>
-        <li>Capture an estimate request and separate email and SMS consent choices.</li>
-        <li>Use Conversation AI to ask intake questions and identify requests for human review in a controlled preview.</li>
-        <li>Offer self-service appointment booking and stop queued follow-up after a booking.</li>
-        <li>Record email replies and recheck eligibility before sending follow-up.</li>
-        <li>Use a PostgreSQL event ledger to guard CRM opportunity creation against replay. Evaluate estimate acceptance, CRM won status and payment evidence separately in the local demo.</li>
+      <h2 id="flow">What happens to a quote request</h2>
+      <ol class="steps">
+        <li><strong>Capture the request and consent.</strong> The estimate form records contact details in HighLevel and captures email and SMS follow-up choices separately.</li>
+        <li><strong>Ask the next question.</strong> In the controlled Conversation AI preview, a customer asks for an air-conditioning replacement estimate and the assistant asks what system they currently have. The intake is designed to flag requests for team review when needed. The same approach can be adapted for plumbing, electrical, and other services that start with a quote.</li>
+        <li><strong>Offer a booking.</strong> Customers can choose an available time, enter their details, and confirm their contact preferences.</li>
+        <li><strong>Recheck before following up.</strong> A booking can remove a contact from queued follow-up. An email reply is recorded for an eligibility check. Consent withdrawal is covered in controlled QA.</li>
+        <li><strong>Keep outcomes distinct.</strong> The local demo tracks estimate acceptance, CRM won status, and payment evidence separately. The controlled replay check used a PostgreSQL event ledger to guard the CRM write.</li>
       </ol>
     </section>
+
     <section aria-labelledby="evidence">
       <h2 id="evidence">What the tests showed</h2>
-      <div class="grid">
-        <figure><img src="evidence/01-agent-preview.png" width="258" height="335" alt="HighLevel agent preview asking about the customer's current air-conditioning system"><figcaption>Controlled AI intake preview using an estimate request.</figcaption></figure>
-        <figure><img src="evidence/08-estimate-request-form.png" width="806" height="760" alt="Estimate request form with separate optional email and SMS consent choices"><figcaption>Estimate request form with separate consent choices.</figcaption></figure>
-        <figure><img src="evidence/05-booking-stop-log.png" width="752" height="64" alt="HighLevel audit row showing Remove from workflow with Executed status"><figcaption>Controlled booking test. HighLevel logged the follow-up removal action as executed.</figcaption></figure>
+      <div class="case-grid evidence">
+        <figure class="case-card"><a href="evidence/01-agent-preview.png"><img class="portrait" loading="lazy" src="evidence/01-agent-preview.png" width="258" height="335" alt="HighLevel test chat asking about the customer's current air-conditioning system"></a><figcaption><strong>AI intake preview.</strong> The assistant asks a question tied to the quote request.</figcaption></figure>
+        <figure class="case-card"><a href="evidence/08-estimate-request-form.png"><img class="portrait" loading="lazy" src="evidence/08-estimate-request-form.png" width="806" height="760" alt="Estimate request form with separate email and SMS consent choices"></a><figcaption><strong>Request form.</strong> Email and SMS have separate consent choices.</figcaption></figure>
+        <figure class="case-card"><a href="evidence/05-booking-stop-log.png"><img loading="lazy" src="evidence/05-booking-stop-log.png" width="752" height="64" alt="HighLevel log with an Executed status for Remove from workflow"></a><figcaption><strong>Booking test.</strong> HighLevel logged the removal from queued follow-up.</figcaption></figure>
+        <figure class="case-card"><a href="evidence/email-reply-test.png"><img loading="lazy" src="evidence/email-reply-test.png" alt="Controlled email reply with the workflow stop result and the QA wait note"></a><figcaption><strong>Separate reply test.</strong> HighLevel recorded the reply. After the QA wait was manually advanced, the workflow took the stop branch.</figcaption></figure>
       </div>
-      <ul>
-        <li><strong>8 controlled HighLevel recovery and consent scenarios</strong> included consent withdrawal. In a separate email-reply test, the reply was tagged and the workflow took the stop branch after the QA wait was advanced.</li>
-        <li><strong>88 local regression tests passed</strong> in a run backed by a disposable PostgreSQL database. A separate controlled replay check left one opportunity in the CRM.</li>
-      </ul>
-      <p>This independent prototype used synthetic contacts. Live validation covers the individual HighLevel paths above. The direct booking-to-opportunity API integration, automated SMS delivery and production rollout remain unverified.</p>
-      <a class="back" href="https://github.com/mahdi-eqbal/revenue-systems-gtm-engineering-portfolio/tree/main/projects/lead-recovery-booking">Project documentation on GitHub ↗</a>
+      <div class="case-grid stats">
+        <article class="case-card"><h3>8 HighLevel QA scenarios</h3><p>Controlled recovery and consent checks, including consent withdrawal.</p></article>
+        <article class="case-card"><h3>88 local tests passed</h3><p>Regression tests backed by a disposable PostgreSQL database.</p></article>
+      </div>
+      <details class="architecture">
+        <summary>See how the booking checks and replay protection work</summary>
+        <p>The local booking route checks appointment status, location, calendar, contact identity, and consent. A failed check skips the opportunity write. In a separate, manually orchestrated test, PostgreSQL reserved an event key, the HighLevel opportunity was created and its key read back, then the ledger entry was completed. The replay was blocked and the final CRM lookup found one opportunity.</p>
+        <a href="evidence/ledger-round-trip.png"><img loading="lazy" src="evidence/ledger-round-trip.png" alt="Evidence card showing event reservation, CRM write and key read-back, ledger completion, and the one-opportunity lookup"></a>
+      </details>
+      <p class="scope-note"><strong>Validation scope.</strong> Tests used synthetic contacts and controlled paths. Automated SMS delivery, the direct live booking-to-opportunity integration, and production rollout remain unverified.</p>
     </section>
+
     <section aria-labelledby="model">
-      <h2 id="model">Illustrative workload model</h2>
-      <p>At 500 eligible requests per month, a model of 12 minutes of manual handling versus 1 minute of average staff time would free roughly 92 hours a month. The one-minute average assumes that 10% of requests take 10 minutes of human handling. At the U.S. median customer service wage of $21.53 an hour, that time is worth about $1,974 a month before implementation and operating costs.</p>
-      <p>Volume, handling times and exception rates are scenario assumptions. <a href="https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm">U.S. Bureau of Labor Statistics wage benchmark ↗</a></p>
+      <h2 id="model">What saved staff time could be worth</h2>
+      <p>Both monthly scenarios assume 12 minutes of manual handling per eligible request versus 1 minute of average staff time with automation. The average assumes 10% of requests need 10 minutes of staff handling.</p>
+      <div class="case-grid stats">
+        <article class="case-card"><h3>90 eligible requests / month</h3><p><strong>16½ staff hours</strong> · about <strong>$355</strong> in gross staff-time value.</p></article>
+        <article class="case-card"><h3>500 eligible requests / month</h3><p><strong>About 92 staff hours</strong> · about <strong>$1,974</strong> in gross staff-time value.</p></article>
+      </div>
+      <p>Figures are modeled using $21.53 per staff hour before software, setup, and operating costs. <a class="case-link" href="https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm">U.S. BLS wage reference ↗</a></p>
     </section>
     <footer class="footer"><span>Mahdi Eqbal</span><a href="../../">Portfolio home</a></footer>
   </main>
