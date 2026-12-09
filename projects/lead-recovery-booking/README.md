@@ -1,4 +1,6 @@
-# AI Lead Recovery & Booking
+# AI Lead-to-Opportunity System
+
+*Previously published as AI Lead Recovery & Booking. Focus: AI lead recovery, qualification, booking and controlled CRM handoff.*
 
 An independent HighLevel prototype for local service businesses. It records quote requests and channel consent, uses AI to ask an intake question, helps customers book, and rechecks queued follow-up after customer activity.
 
