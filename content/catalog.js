@@ -113,8 +113,8 @@ window.PORTFOLIO = {
       video: null, accent: 'amber'
     },
     {
-      id: 'lead-recovery-booking', number: '11', category: 'HighLevel / AI Lead Recovery',
-      title: 'AI Lead Recovery & Booking',
+      id: 'lead-recovery-booking', number: '11', category: 'HighLevel / AI Lead-to-Opportunity',
+      title: 'AI Lead-to-Opportunity System',
       description: 'A consent-aware service-business prototype covering AI intake, self-service booking, estimate follow-up and CRM outcomes.',
       problem: 'A booking, reply or repeated event needs a clear workflow decision so the team can avoid stale follow-up and duplicate opportunities.',
       built: ['AI intake and human-review preview', 'Estimate and booking forms with controlled follow-up tests', 'Replay protection and local outcome verification'],
@@ -125,8 +125,8 @@ window.PORTFOLIO = {
     },
   ],
   videos: [
-    { id: 'lead-recovery-agency', type: 'Agency walkthrough', duration: 'Short walkthrough', title: 'AI Lead Recovery & Booking for HighLevel agencies', description: 'A walkthrough of intake, booking, follow-up rules, and controlled tests for agencies that serve local businesses.', video: 'https://youtu.be/IDbfLEw6QUw', thumb: './projects/lead-recovery-booking/media/agency.jpg', related: 'AI Lead Recovery & Booking' },
-    { id: 'lead-recovery-service-business', type: 'Service-business walkthrough', duration: 'Short walkthrough', title: 'Keep quote requests moving while your team is on a job', description: 'See how AI intake, appointment booking, and follow-up checks handle a quote request.', video: 'https://youtu.be/sS4sKWWhOnU', thumb: './projects/lead-recovery-booking/media/service-business.jpg', related: 'AI Lead Recovery & Booking' },
+    { id: 'lead-recovery-agency', type: 'Agency walkthrough', duration: 'Short walkthrough', title: 'AI Lead Recovery & Booking for HighLevel agencies', description: 'A walkthrough of intake, booking, follow-up rules, and controlled tests for agencies that serve local businesses.', video: 'https://youtu.be/IDbfLEw6QUw', thumb: './projects/lead-recovery-booking/media/agency.jpg', related: 'AI Lead-to-Opportunity System' },
+    { id: 'lead-recovery-service-business', type: 'Service-business walkthrough', duration: 'Short walkthrough', title: 'Keep quote requests moving while your team is on a job', description: 'See how AI intake, appointment booking, and follow-up checks handle a quote request.', video: 'https://youtu.be/sS4sKWWhOnU', thumb: './projects/lead-recovery-booking/media/service-business.jpg', related: 'AI Lead-to-Opportunity System' },
     { id: 'kajabi-overview', type: 'Illustrated project overview', duration: 'Short walkthrough', title: 'Kajabi lead capture and consent-based email automation', description: 'Narrated overview of a published Kajabi funnel, marketing-consent branch, contact tagging and a configured three-message nurture series. Illustrative graphics, not a screen recording.', video: 'https://youtu.be/pZIc1UYPD8c', thumb: 'https://i.ytimg.com/vi/pZIc1UYPD8c/hqdefault.jpg', related: 'Kajabi Email Automation' },
     { id: 'p02-client', type: 'Client demo', duration: '0:49', title: 'From website enquiry to a booked estimate', description: 'See how the qualified visitor, calendar booking and cancellation follow-up stay connected to the same CRM opportunity.', video: 'https://youtu.be/wDQ9OIw7vF8', thumb: 'https://i.ytimg.com/vi/wDQ9OIw7vF8/hqdefault.jpg', related: 'P02 — HighLevel' },
     { id: 'p02-engineering', type: 'Technical walkthrough', duration: '2:02', title: 'HighLevel workflow traces, rebooking fix and cancellation review', description: 'Inspect qualification and booking triggers, the HTTP 400 root cause, pipeline-order correction and verified task creation.', video: 'https://youtu.be/YzEYjj9Y1rY', thumb: 'https://i.ytimg.com/vi/YzEYjj9Y1rY/hqdefault.jpg', related: 'P02 — HighLevel' },
