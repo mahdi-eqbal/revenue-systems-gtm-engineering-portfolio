@@ -13,6 +13,14 @@ Selected end-to-end implementations across CRM architecture, GTM automation, ope
 
 **[Explore the live portfolio](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/)** · **[Try the HandoffTrace synthetic preview](https://handofftrace.htlabs.workers.dev/)**
 
+## Featured case study · AI quoting in ERPNext
+
+[![From email to order draft](projects/opportunity-to-order/hero.jpg)](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/opportunity-to-order/)
+
+A simulated HVAC distributor receives a purchase order one penny above the approved unit price. Try the price check, trace the correction to a £342 draft and estimate staff capacity with your own assumptions.
+
+[Interactive case study](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/opportunity-to-order/) · [Product tour (2:11)](https://youtu.be/oC9EXls0Cv4) · [Engineering walkthrough (4:44)](https://youtu.be/-unrL-bLxr8) · [Test notes](projects/opportunity-to-order/)
+
 ## Portfolio at a Glance
 
 | System | Revenue problem | Core stack | Primary capability |

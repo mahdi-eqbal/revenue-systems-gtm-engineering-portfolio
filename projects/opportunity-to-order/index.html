@@ -1,23 +1,55 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Opportunity to Order | Mahdi Eqbal</title><meta name="description" content="An HVAC sales automation case study. Follow a customer request from email to an ERPNext draft, including a one-penny price conflict.">
-<style>*{box-sizing:border-box}body{margin:0;color:#142d40;background:#f4f7f6;font:17px/1.6 system-ui}main,nav,section{width:min(1080px,90%);margin:auto}header,footer{background:linear-gradient(115deg,#07172e,#104852);color:white;padding:28px 0 62px}nav,.row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}a{color:inherit;text-underline-offset:5px}small{color:#52e0c3;font-weight:700;letter-spacing:.1em}h1{font-size:clamp(38px,6.2vw,80px);letter-spacing:-.055em;line-height:1.04;margin:22px 0}h2{font-size:clamp(27px,4vw,40px);line-height:1.1;letter-spacing:-.04em}p{max-width:740px}section{margin-top:54px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:14px;margin:26px 0}article{padding:24px;border:1px solid #d5e0df;border-radius:16px;background:white}strong{display:block;color:#07695e;font-size:26px;margin-bottom:8px}article.warn{background:#ffead8}article.warn strong{color:#943c19}main{padding:38px 0}.btn{display:inline-block;background:#5ce6c7;border-radius:9px;padding:12px 19px;text-decoration:none;color:#08243a;font-weight:700}li{margin:12px 0}footer{padding-top:1px}</style></head>
-<body><header><nav><a href="../../">← Mahdi Eqbal / Portfolio</a><a href="#contact">Discuss a pilot</a></nav>
-<section><small>B2B DISTRIBUTION　 /　 ENGINEERING CASE STUDY</small><h1>Would you catch a<br>one-penny difference?</h1>
-<p>A buyer ordered two fans. The quantity and product matched the approved quote, but the price was off by a penny per fan. The sales desk stopped the order and kept the evidence.</p>
-<small>REAL SOFTWARE　 ·　 SIMULATED TRANSACTIONS</small></section></header>
-<main><h2>One request, two revisions</h2><div class="grid">
-<article><strong>£142.50</strong>Approved unit price for two fans at Fenmere, a fictional HVAC distributor.</article>
-<article class="warn"><strong>£142.51</strong>The first purchase order went on hold. The reviewer could compare both rates.</article>
-<article><strong>£342.00</strong>After correction, ERPNext held a linked draft for £285 plus £57 VAT. It remained unsubmitted.</article></div>
-<h2>How the desk works</h2>
-<ol><li><b>Capture.</b> A monitored internal mailbox imports approved test messages. Sales can review the original request alongside extracted lines.</li>
-<li><b>Validate.</b> A live OpenAI test extracted five fields from a standard request. A separate missing-quantity example went on hold. The model cannot approve a quote.</li>
-<li><b>Review.</b> ERPNext provides price and stock data. A second operator approves the quotation. A linked CRM opportunity tracks progress.</li>
-<li><b>Follow up.</b> Mailpit captures the PDF and reminders internally. Buyer acceptance stops reminders. The desk checks the purchase order before drafting the sale.</li></ol>
-<h2>What we tested</h2><div class="grid"><article><strong>17 scenarios</strong>Offline replay covered 72 events and 10 exceptions. Repeating it produced the same dashboard fingerprint.</article>
-<article><strong>2 computers</strong>The showcase was restored on a second physical host. All 17 operational table counts matched across a service restart.</article>
-<article><strong>1 reminder</strong>In an accelerated test, a reminder arrived after 63 seconds. No second reminder followed acceptance.</article></div>
-<p>A local classifier got 20 of 24 sample intents right. The four misses illustrate why review matters. This small test does not measure OpenAI accuracy. The environment used synthetic records, internal mail and supervised approvals. Production performance and customer savings remain unmeasured.</p></main>
-<footer id="contact"><section><small>WORK WITH MAHDI EQBAL</small><h2>Start with one product family.</h2><p>Bring an anonymised enquiry and your approval rules. We can map the integration and agree how to measure handling time, missed items and incorrect releases.</p>
-<div class="row"><a class="btn" href="https://www.linkedin.com/in/mahdi-eqbal">Connect on LinkedIn ↗</a><a href="../../#contact">Email and portfolio →</a></div></section></footer></body></html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI quoting in ERPNext | Opportunity to Order · Mahdi Eqbal</title>
+<meta name="description" content="Follow an HVAC quote from email to ERPNext. Try a one-penny price check, see five demos and explore the results of 17 scenarios.">
+<link rel="canonical" href="https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/opportunity-to-order/"><link rel="icon" href="../../favicon.svg">
+<meta property="og:title" content="From email to a verified sales order draft">
+<meta property="og:type" content="website"><meta property="og:url" content="https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/opportunity-to-order/">
+<meta property="og:image" content="https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/opportunity-to-order/hero.jpg">
+<meta property="og:description" content="A hands-on B2B sales automation case study by Mahdi Eqbal.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="case.css"><script defer src="case.js"></script>
+</head><body>
+<header><nav class="wrap"><a class="brand" href="../../">↖ Mahdi Eqbal</a><div><a href="#films">Videos</a><a href="#evidence">Test results</a><a href="#value">Calculator</a></div><a class="talk" href="#contact">Discuss a pilot ↗</a></nav></header>
+<main>
+<section class="hero"><div class="wrap pair">
+<div><small>P02 &nbsp; / &nbsp; B2B sales automation</small>
+<h1>From inbox to<br>order draft<span>.</span></h1>
+<p>AI reads the buyer’s email. Sales approves the quote. When a purchase order comes back one penny over the agreed price, the system stops it.</p>
+<div class="actions"><a class="button" href="#films">▶ &nbsp; Watch the demo · 2:11</a><a href="#workflow">See the workflow ↓</a></div>
+</div>
+<div class="panel">
+<div class="row"><small>Try the price check</small><em>Simulation</em></div>
+<h3>Two ventilation fans</h3>
+<div class="sku">FAN-125-EC &nbsp; / &nbsp; Birmingham collection</div>
+<div class="switch"><button aria-pressed="true" data-index="0">Original PO</button><button aria-pressed="false" data-index="1">Corrected PO</button></div>
+<div class="row"><span>Approved unit price</span><b>£142.50</b></div>
+<div class="row"><span>Buyer’s unit price</span><b id="price">£142.51</b></div>
+<div class="result" aria-live="polite"><strong id="status">On hold · +£0.01 per fan</strong><div id="reason">Sales needs a corrected purchase order.</div></div>
+</div></div></section>
+<section class="wrap section" id="films"><small>01 &nbsp; / &nbsp; Video library</small><h2>See the system in action.</h2>
+<div class="player"><div><div class="screen"><a id="poster" href="https://youtu.be/oC9EXls0Cv4" aria-label="Play product tour on YouTube"><img src="hero.jpg" alt="Email to ERP order"><i>▶</i></a></div>
+<div class="row under"><span>Playback loads YouTube</span><a id="external" href="https://youtu.be/oC9EXls0Cv4" target="_blank" rel="noopener">Open on YouTube ↗</a></div></div>
+<div class="choices">
+<a href="https://youtu.be/oC9EXls0Cv4" data-video="oC9EXls0Cv4" aria-current="true"><img src="hero.jpg" alt=""><div><small>Product tour · 2:11</small><b>From email to ERP draft</b></div></a>
+<a href="https://youtu.be/9CVapj84hGs" data-video="9CVapj84hGs" ><img src="penny.jpg" alt=""><div><small>Quick demo · 0:29</small><b>The one-penny test</b></div></a>
+<a href="https://youtu.be/Sr-P9VY5-_I" data-video="Sr-P9VY5-_I" ><img src="hours.jpg" alt=""><div><small>Business case · 0:53</small><b>Could sales recover 200 hours?</b></div></a>
+<a href="https://youtu.be/dRYcsKpRG_o" data-video="dRYcsKpRG_o" ><img src="sales.jpg" alt=""><div><small>Sales operations · 1:25</small><b>Stop retyping order details</b></div></a>
+<a href="https://youtu.be/-unrL-bLxr8" data-video="-unrL-bLxr8" ><img src="tests.jpg" alt=""><div><small>Engineering · 4:44</small><b>Inside 17 test scenarios</b></div></a>
+</div></div></section>
+<section class="band" id="workflow"><div class="wrap section"><small>02 &nbsp; / &nbsp; How it works</small><h2>One request, two revisions.</h2>
+<div class="steps"><article><small>01</small><h3>Read the email</h3><p>OpenAI extracts the reference, part, quantity, unit and pickup date. Sales can check each field against the buyer’s words.</p></article><article><small>02</small><h3>Review the quote</h3><p>ERPNext supplies stock and prices. Missing quantities or insufficient stock put the quote on hold. A second operator approves the terms.</p></article><article><small>03</small><h3>Follow up once</h3><p>The CRM tracks the opportunity. Mailpit captures the PDF and reminders internally. Acceptance stops follow-up.</p></article><article><small>04</small><h3>Verify the order</h3><p>Both purchase order revisions remain visible. The corrected draft totals £285 plus £57 VAT. A read-back confirms £342 in ERPNext.</p></article></div>
+</div></section>
+<section class="wrap section" id="evidence"><small>03 &nbsp; / &nbsp; Engineering evidence</small><h2>What happened under test?</h2>
+<p class="intro">Fenmere is a fictional HVAC distributor. I tested real software with synthetic records, internal email and supervised approvals. The final draft stayed unsubmitted.</p>
+<div class="evidence"><strong>17 scenarios</strong><div><b>Repeatability</b><p>Two runs of 72 events, including 10 exceptions, produced the same dashboard fingerprint.</p></div><a href="https://youtu.be/-unrL-bLxr8?t=195">Watch 3:15 ↗</a></div><div class="evidence"><strong>5 fields</strong><div><b>AI validation</b><p>The first reference check failed. A fresh request with a clearer label passed all five checks under the same rule.</p></div><a href="https://youtu.be/-unrL-bLxr8?t=54">Watch 0:54 ↗</a></div><div class="evidence"><strong>63 seconds</strong><div><b>Reminder timing</b><p>A one-minute test replaced the usual three-business-day wait. One reminder arrived. None followed acceptance.</p></div><a href="https://youtu.be/-unrL-bLxr8?t=143">Watch 2:23 ↗</a></div><div class="evidence"><strong>2 computers</strong><div><b>Restore test</b><p>After restoration on a second physical host and a service restart, counts matched across 17 operational tables. No new orders appeared.</p></div><a href="https://youtu.be/-unrL-bLxr8?t=226">Watch 3:46 ↗</a></div>
+<details><summary>Test limits and the four classification errors</summary><p>A separate local classifier identified 20 of 24 message intents correctly. That small test did not measure OpenAI extraction accuracy. A suggested intent cannot authorize an order. The restore test covered a service restart. Unattended production recovery, throughput and customer savings remain unverified.</p></details>
+</section>
+<section class="band" id="value"><div class="wrap section pair"><div><small>04 &nbsp; / &nbsp; Capacity calculator</small><h2>What would 12 minutes save?</h2><p>Change the assumptions to estimate time your team could spend on customers. Inputs stay in your browser.</p>
+<div class="fields"><label>Requests per month<input type="number" min="0" step="any" value="1000"></label><label>Minutes saved per request<input type="number" min="0" step="any" value="12"></label><label>Hourly cost (£)<input type="number" min="0" step="any" value="35"></label></div></div>
+<div class="estimate"><small>Illustrative estimate</small><output aria-live="polite"></output><p>Gross staff capacity before implementation and running costs. Actual cash savings have not been measured.</p></div>
+</div></section>
+</main><footer id="contact"><div class="wrap section"><small>Mahdi Eqbal &nbsp; / &nbsp; Revenue Systems &amp; GTM Engineering</small><h2>Start with one product family.</h2><p>Bring an anonymized inquiry and your approval rules. We’ll map the handoffs and agree how to measure processing time, missed items and incorrect releases.</p>
+<div class="actions"><a class="button" href="mailto:m.mahdi.eqbal@gmail.com?subject=P02%20quoting%20pilot">Discuss a pilot ↗</a><a href="https://www.linkedin.com/in/mahdi-eqbal/">LinkedIn ↗</a><a href="../../">All projects ↑</a></div></div></footer>
+</body></html>

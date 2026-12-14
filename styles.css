@@ -18,3 +18,9 @@
 .section-intro>p a{color:var(--accent);font-weight:700;text-decoration:none}.section-intro>p a:hover{text-decoration:underline}
 @media(max-width:800px){.project.featured-product{grid-column:span 2;grid-template-columns:1fr;min-height:0}.featured-product .project-actions{grid-column:1}}
 @media(max-width:570px){.project.featured-product{grid-column:auto}.featured-product .project-actions .preview-link{width:100%}}
+
+.erp-feature{display:grid;grid-template-columns: minmax(0, .85fr) minmax(0,1.15fr);align-items:center;gap:5%;padding-top:64px}
+.erp-feature img{display:block;width:100%;height:auto;border-radius:16px}
+.erp-feature h2{font-size:clamp(28px,3vw,44px);line-height:1.1;margin:14px 0}
+.erp-feature a.inline-link{display:inline-block;margin-top:12px}
+@media(max-width:740px){.erp-feature{grid-template-columns:1fr;gap:24px;padding-top:40px}}

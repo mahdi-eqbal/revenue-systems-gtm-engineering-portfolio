@@ -123,8 +123,20 @@ window.PORTFOLIO = {
       evidence: './projects/lead-recovery-booking/#evidence',
       video: null, accent: 'violet'
     },
+    {
+      id: 'erp-quoting', number: '12', category: 'ERPNext / AI quoting',
+      title: 'From customer email to a verified sales order draft',
+      description: 'Try a one-penny price check, estimate staff time and see a simulated HVAC distributor process a request.',
+      problem: 'Sales must catch missing quantities and changes to approved prices before releasing an order.',
+      built: ['Source checks on five AI-extracted fields', 'Human approval and follow-up controls', '17 replay scenarios and a second-host restore'],
+      tools: ['OpenAI','ERPNext','PostgreSQL','Mailpit'],
+      repo: './projects/opportunity-to-order/',
+      evidence: './projects/opportunity-to-order/#evidence',
+      video: 'https://youtu.be/oC9EXls0Cv4', accent: 'blue'
+    },
   ],
   videos: [
+    { id: 'erp-tour', type: 'Product tour', duration: '2:11', title: 'From email to ERPNext sales order draft', description: 'See how AI extraction, approval and a one-penny discrepancy affect a two-fan order.', video: 'https://youtu.be/oC9EXls0Cv4', thumb: './projects/opportunity-to-order/hero.jpg', related: 'AI quoting' },
     { id: 'lead-recovery-agency', type: 'Agency walkthrough', duration: 'Short walkthrough', title: 'AI Lead Recovery & Booking for HighLevel agencies', description: 'A walkthrough of intake, booking, follow-up rules, and controlled tests for agencies that serve local businesses.', video: 'https://youtu.be/IDbfLEw6QUw', thumb: './projects/lead-recovery-booking/media/agency.jpg', related: 'AI Lead-to-Opportunity System' },
     { id: 'lead-recovery-service-business', type: 'Service-business walkthrough', duration: 'Short walkthrough', title: 'Keep quote requests moving while your team is on a job', description: 'See how AI intake, appointment booking, and follow-up checks handle a quote request.', video: 'https://youtu.be/sS4sKWWhOnU', thumb: './projects/lead-recovery-booking/media/service-business.jpg', related: 'AI Lead-to-Opportunity System' },
     { id: 'kajabi-overview', type: 'Illustrated project overview', duration: 'Short walkthrough', title: 'Kajabi lead capture and consent-based email automation', description: 'Narrated overview of a published Kajabi funnel, marketing-consent branch, contact tagging and a configured three-message nurture series. Illustrative graphics, not a screen recording.', video: 'https://youtu.be/pZIc1UYPD8c', thumb: 'https://i.ytimg.com/vi/pZIc1UYPD8c/hqdefault.jpg', related: 'Kajabi Email Automation' },
