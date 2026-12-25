@@ -1,6 +1,6 @@
-﻿# Revenue Systems & GTM Engineering Portfolio
+# Revenue Systems & GTM Engineering Portfolio
 
-Selected end-to-end implementations across CRM architecture, GTM automation, operational data, qualification and routing, AI-assisted intelligence, reliability, and governance.
+I build systems that help sales teams decide which leads to pursue, who owns the next step and when a customer request is ready for an order. This portfolio follows those decisions from the first product signal to the ERP review desk.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Focus](https://img.shields.io/badge/focus-Revenue_Systems-1f2937)
@@ -9,11 +9,11 @@ Selected end-to-end implementations across CRM architecture, GTM automation, ope
 ![Automation](https://img.shields.io/badge/automation-n8n_%7C_Make-ea4b71)
 ![Data](https://img.shields.io/badge/data-PostgreSQL_%7C_Supabase-3ecf8e)
 
-> I design revenue infrastructure that turns fragmented product, lead, company, and GTM signals into controlled business decisions—with explicit ownership, persistent state, failure handling, and operational evidence.
+> Each case study shows a business decision, the data behind it and what happens when the evidence is missing or conflicting.
 
 **[Explore the live portfolio](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/)** · **[Try the HandoffTrace synthetic preview](https://handofftrace.htlabs.workers.dev/)**
 
-## Featured case study · AI quoting in ERPNext
+## P02 AI Opportunity to Order
 
 [![From email to order draft](projects/opportunity-to-order/hero.jpg)](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/opportunity-to-order/)
 
@@ -21,10 +21,26 @@ A simulated HVAC distributor receives a purchase order one penny above the appro
 
 [Interactive case study](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/opportunity-to-order/) · [Product tour (2:11)](https://youtu.be/oC9EXls0Cv4) · [Engineering walkthrough (4:44)](https://youtu.be/-unrL-bLxr8) · [Test notes](projects/opportunity-to-order/)
 
+**What the desk checks.** P02 brings a request for quotation, an approved price and a buyer’s purchase order into one review workflow. A price discrepancy pauses the line for correction. The operator can trace the revised draft back to its source, and submission requires separate authorisation. If a submission times out, the desk checks ERPNext for an existing order before trying again.
+
+## AI Voice Gateway
+
+> “I need fifty Filter 15 units.”
+
+The two numbers have different jobs. **F15** identifies the product. **50** is the quantity. In the Fenmere mobile demo, the caller hears the proposed line, can correct the quantity without changing the model and explicitly sends the enquiry to an operator. If the product remains unclear, the caller can ask the desk for help.
+
+**How the projects connect.** The gateway captures and confirms the caller’s intent. P02 handles commercial review. In a separate integration exercise, the gateway sent a synthetic text enquiry to an isolated copy of P02 and checked the resulting case. Replaying the same request returned the original receipt. The exercise stopped before quotation or order creation.
+
+**What was demonstrated.** The mobile walkthrough covered spoken input, caller confirmation, operator review and a local receipt. The [interactive ERPNext case study](projects/opportunity-to-order/) illustrates the downstream pricing decision. Both use fictional data.
+
+**Private source repositories** · [P02 · AI Opportunity to Order](https://github.com/mahdi-eqbal/p02-ai-opportunity-to-order) · [AI Voice Gateway](https://github.com/mahdi-eqbal/ai-voice-gateway). These links require repository access. The public case study is available without signing in.
+
 ## Portfolio at a Glance
 
 | System | Revenue problem | Core stack | Primary capability |
 |---|---|---|---|
+| [P02 · AI Opportunity to Order](#p02-ai-opportunity-to-order) | A purchase order conflicts with an approved quote | Python, ERPNext | Line comparison, controlled release and reconciliation |
+| [AI Voice Gateway](#ai-voice-gateway) | Spoken model numbers and quantities can be confused | Python, PostgreSQL, browser audio | Read-back, corrections, operator review and duplicate prevention |
 | [P1 — Product-Led Revenue Qualification & Sales Handoff](https://github.com/mahdi-eqbal/p1-product-led-revenue-system) | Product signals do not become reliable sales action | HubSpot, n8n, PostgreSQL/Supabase, APIs, JavaScript | Identity resolution, qualification, deal guards, and sales handoff |
 | [P2 — Lead-to-Opportunity Revenue Operations](https://github.com/mahdi-eqbal/p2-lead-to-opportunity-revenue-system) | Inbound leads enter the CRM with inconsistent quality, routing, and follow-up | Salesforce, Salesforce Flow, n8n, PostgreSQL/Supabase, APIs | Validation, routing, SLA, CRM identity, and failure handling |
 | [P3 — AI-Assisted GTM Intelligence & Account Prioritization](https://github.com/mahdi-eqbal/p3-ai-gtm-intelligence-system) | Target-account lists lack evidence, timing, prioritization, and uncertainty controls | Clay, Claygent, GTM Signals, structured AI, deterministic scoring | Enrichment, evidence-aware research, scoring, and human review |
@@ -229,7 +245,7 @@ An independent hands-on Kajabi build for a fictional online-learning business. T
 
 These projects and the in-development product are documented engineering implementations using synthetic or public-safe evidence. Some were built with AI-assisted implementation, guided by explicit engineering requirements and local validation.
 
-They do not represent client deployments, employer projects, paid engagements, production SaaS implementations, or claimed commercial revenue results. The HandoffTrace (formerly Revenue Leak Monitor) commercial source is private and not licensed under this public portfolio's MIT license.
+They do not represent client deployments, employer projects, paid engagements, production SaaS implementations, or claimed commercial revenue results. The MIT license for this portfolio does not cover the private source repositories for HandoffTrace, P02 AI Opportunity to Order or AI Voice Gateway.
 
 The portfolio is intended to demonstrate practical Revenue Systems and GTM Engineering capability through implemented, tested, documented, and evidence-backed systems.
 
