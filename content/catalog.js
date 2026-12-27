@@ -134,6 +134,17 @@ window.PORTFOLIO = {
       evidence: './projects/opportunity-to-order/#evidence',
       video: 'https://youtu.be/oC9EXls0Cv4', accent: 'blue'
     },
+    {
+      id: 'p03-order-to-cash', number: '13', category: 'ERPNext / Accounts Receivable',
+      title: 'Which invoice did £342 pay?',
+      description: 'Follow two HVAC orders from delivery to settlement and compare two ways to apply the same payment.',
+      problem: 'A receipt exactly matches one invoice, but the customer split it across two.',
+      built: ['Invoice-level balance checks in ERPNext', 'Exception routing in n8n', 'Separate QuickBooks sandbox verification'],
+      tools: ['ERPNext','Python','n8n','PostgreSQL','Power BI','QuickBooks'],
+      repo: './projects/order-to-cash/',
+      evidence: './projects/order-to-cash/#evidence',
+      video: null, accent: 'amber'
+    },
   ],
   videos: [
     { id: 'erp-tour', type: 'Product tour', duration: '2:11', title: 'From email to ERPNext sales order draft', description: 'See how AI extraction, approval and a one-penny discrepancy affect a two-fan order.', video: 'https://youtu.be/oC9EXls0Cv4', thumb: './projects/opportunity-to-order/hero.jpg', related: 'AI quoting' },

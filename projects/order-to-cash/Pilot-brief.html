@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';base-uri 'none'">
+<title>Fenmere | Pilot brief</title>
+<style>
+body{margin:auto;max-width:860px;background:#f3f4ee;padding:4%;color:#123c40;font:16px/1.55 system-ui}
+header,footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{font-weight:bold;letter-spacing:.1em}h1{font:normal clamp(32px,5vw,52px)/1.07 Georgia;margin:30px 0 15px}
+h2{font-size:19px;margin:0 0 8px}article{padding:20px;margin:14px 0;background:white;border-radius:12px;break-inside:avoid}
+p{margin:6px 0}a{color:#08665d}footer{margin-top:24px}li{margin:5px 0}ul{margin:0;padding-left:22px}
+@media print{footer{display:none}body{font-size:11pt;padding:0;background:white}article{padding:6px 0}}
+</style>
+<header>FENMERE <span>FINANCE PILOT · DISCUSSION GUIDE</span></header>
+<h1>Can we trust each allocation?</h1>
+<p>Start with one company, one currency and one bank account. Compare proposed allocations with a finance-approved baseline before granting posting access.</p>
+<article><h2>1 &nbsp; Bring a redacted sample</h2>
+<p>Provide open invoices at the start of the period, a bank export, remittances and the accepted allocation history. Keep reference numbers consistent across files. Include a split receipt, duplicate, short payment and missing advice. Remove credentials, account numbers and personal details.</p></article>
+<article><h2>2 &nbsp; Run in parallel</h2>
+<p>The finance lead defines cutoffs, credit rules and exceptions. The implementation team maps the files and returns a proposed allocation per invoice, an exception list and an audit trail. A reviewer signs off each difference. The pilot sends no reminders and posts no transactions.</p></article>
+<article><h2>3 &nbsp; Decide whether to proceed</h2>
+<ul><li>Compare applied amounts and residual cash for every receipt. An identical total can hide a wrong invoice.</li>
+<li>Require zero unexplained differences, zero duplicate allocations on replay and a named owner for every unresolved item.</li>
+<li>Measure review minutes and exception rates against the same sample. Enter observed figures in the calculator. Its defaults are illustrative.</li></ul></article>
+<article><h2>What the lab demonstrated</h2>
+<p>In the February ERPNext simulation, two receipts cleared £1,026. A separate QuickBooks US Sandbox test allocated $342 across two invoices, leaving $684 open. The QuickBooks test did not verify bank clearance. The December collections example is independent.</p>
+<p>Any production rollout needs a separate scope covering access, retention, recovery, accounting policy and approval responsibilities.</p></article>
+<footer><a href="./">← Allocation demo</a><a href="Pilot-ROI.html">Estimate value →</a></footer></html>

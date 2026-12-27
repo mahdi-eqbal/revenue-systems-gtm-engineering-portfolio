@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-2wR7lN3AilwweOkqpGDFHJthzAcuAKt77huG9qTwl9I='">
+<title>Fenmere | The £342 receipt</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:980px;padding:4vw;background:#f4f3ed;color:#15383b;font:16px/1.5 system-ui}
+header,footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;border-bottom:1px solid #bdcbc6;padding:14px 0}
+header b{letter-spacing:3px}h1{font:normal clamp(36px,5vw,60px)/1.06 Georgia;margin:34px 0 14px;max-width:730px}
+p{max-width:710px}input{position:absolute;opacity:0}label{display:inline-block;cursor:pointer;padding:10px 16px;border:1px solid #125755;border-radius:30px;margin:6px 2px}
+input:focus-visible+label{outline:3px solid #ba6819}input:checked+label{background:#125755;color:white}
+section{display:none;background:white;border-radius:15px;margin-top:12px;padding:clamp(12px,3vw,30px)}
+#face:checked~.face,#advice:checked~.advice,#hold:checked~.hold{display:block}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;border-bottom:1px solid #dee4e0;padding:12px 0}th:first-child,td:first-child{text-align:left}
+small{display:block;color:#546a68;font-weight:400}article{display:flex;gap:5vw;flex-wrap:wrap;padding-top:20px}strong{font-size:30px;display:block}article div:last-child{color:#985013}
+h2{font-size:20px;margin:0 0 10px}aside{padding:22px 0}footer{border-top:1px solid #bdcbc6;border-bottom:none}
+@media(max-width:520px){table,label,article{font-size:13px}strong{font-size:23px}label{padding:8px}article{gap:14px}}
+@media print{section{display:block;break-inside:avoid}label,input{display:none}}
+fieldset{border:0;border-top:1px solid #dee4e0;padding:16px 0 0;margin:0}
+fieldset input{position:static;opacity:1;width:100%;accent-color:#125755;cursor:pointer}
+fieldset label{border:0;padding:0;margin:0}output{float:right;font-weight:700}
+@media print{fieldset{display:none}}
+</style>
+<header><b>FENMERE / HVAC</b><span>Receivables review · 25 Dec 2026 · Synthetic case</span></header>
+<h1>Which invoice would you close with £342?</h1>
+<p>One invoice matches the deposit exactly. The customer’s payment advice splits the money across two invoices. Compare the decisions below.</p>
+<input type="radio" name="mode" id="face" checked><label for="face">1 · Amount alone</label>
+<input type="radio" name="mode" id="advice"><label for="advice">2 · Payment advice</label>
+<input type="radio" name="mode" id="hold"><label for="hold">3 · Dispute</label>
+<section class="face"><h2>A misleading match · hypothetical</h2>
+    <table><thead><tr><th>Invoice</th><th>Original</th><th>Applied</th><th>Open</th></tr></thead>
+    <tbody><tr><th>INV-4101<small>Due 15 Dec</small></th><td>£342</td><td>£342</td><td>£0</td></tr>
+    <tr><th>INV-4102<small>Due 31 Dec</small></th><td>£513</td><td>£0</td><td>£513</td></tr></tbody></table>
+    <article><div>Open balance<strong>£513</strong></div><div>Overdue<strong>£0</strong></div>
+    <div>On hold<strong>£0</strong></div><div>Eligible for review<strong>£0</strong></div></article>
+    <p>Closing the older invoice would hide £242 overdue. The total outstanding still agrees with the ledger.</p></section><section class="advice"><h2>The customer’s split · verified case</h2>
+    <table><thead><tr><th>Invoice</th><th>Original</th><th>Applied</th><th>Open</th></tr></thead>
+    <tbody><tr><th>INV-4101<small>Due 15 Dec</small></th><td>£342</td><td>£100</td><td>£242</td></tr>
+    <tr><th>INV-4102<small>Due 31 Dec</small></th><td>£513</td><td>£242</td><td>£271</td></tr></tbody></table>
+    <article><div>Open balance<strong>£513</strong></div><div>Overdue<strong>£242</strong></div>
+    <div>On hold<strong>£0</strong></div><div>Eligible for review<strong>£242</strong></div></article>
+    <p>The receipt is fully allocated. The older invoice is ten days overdue. The second balance is due in six days.</p></section><section class="hold"><h2>What if the buyer disputes part of INV-4101?</h2>
+    <table><thead><tr><th>Invoice</th><th>Original</th><th>Applied</th><th>Open</th></tr></thead>
+    <tbody><tr><th>INV-4101<small>Due 15 Dec</small></th><td>£342</td><td>£100</td><td>£242</td></tr>
+    <tr><th>INV-4102<small>Due 31 Dec</small></th><td>£513</td><td>£242</td><td>£271</td></tr></tbody></table>
+    <article><div>Open balance<strong>£513</strong></div><div>Overdue<strong>£242</strong></div>
+    <div>On hold<strong>£100</strong></div><div>Eligible for review<strong>£142</strong></div></article>
+    <fieldset><label for="claim">Disputed amount on INV-4101</label>
+    <output id="claimed" for="claim">£100.00</output>
+    <input id="claim" type="range" min="0" max="24200" step="1" value="10000"></fieldset><p aria-live='polite'>£142 remains eligible for follow-up review.</p></section>
+<script>const slider = document.getElementById("claim");
+const amounts = document.querySelectorAll(".hold strong");
+const formatGBP = pence => "£" + (pence / 100).toFixed(2);
+function updateClaim() {
+  const held = slider.valueAsNumber;
+  const eligible = Number(slider.max) - held;
+  document.getElementById("claimed").textContent = amounts[2].textContent = formatGBP(held);
+  amounts[3].textContent = formatGBP(eligible);
+  slider.setAttribute("aria-valuetext", formatGBP(held));
+  document.querySelector(".hold p").textContent = eligible === 0
+    ? "The entire overdue balance is on hold. Follow-up is blocked."
+    : formatGBP(eligible) + " remains eligible for review. The open balance stays at £513. No reminder is sent.";
+}
+slider.addEventListener("input", updateClaim);
+updateClaim();
+</script>
+<aside><h2>What would a pilot cover?</h2>One GBP bank export, one company and a sample of customer payment instructions. A reviewer gets proposed allocations and reasons for holds. Measure review time and incorrect invoice matches before enabling any posting.</aside>
+<footer><span>Offline simulation · No payments or reminders sent</span><span>GBP · 1–25 Dec · Partial period</span></footer>
+</html>
