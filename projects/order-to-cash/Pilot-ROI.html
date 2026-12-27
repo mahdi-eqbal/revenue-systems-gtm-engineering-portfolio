@@ -1,0 +1,42 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fenmere | Pilot economics</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#11383b;background:#f4f6f2;font:16px/1.5 system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:5vw 20px}header{display:flex;justify-content:space-between;font-size:13px;font-weight:700;letter-spacing:2px}
+h1{font:clamp(34px,6vw,57px)/1.08 Georgia;margin:38px 0 15px}p{max-width:70ch;color:#46605d}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:26px 0}
+form,article{padding:26px;border-radius:20px;background:white}article{background:#123d3e;color:white}
+label{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0}
+input,button{font:inherit;border:1px solid #b5c9c4;border-radius:8px;padding:8px;width:98px;text-align:right}
+button{color:#0a6054;background:#e4f6eb;cursor:pointer;width:auto;margin-top:12px}
+strong{font:46px Georgia;display:block;margin:10px 0 25px;color:#c3efc5}
+dl{display:grid;grid-template-columns:1fr auto;gap:16px}dd{margin:0;font-weight:700}article p{color:#d8e6e2;font-size:14px}small{color:#536b67}
+@media(max-width:720px){section{grid-template-columns:1fr}form,article{padding:18px}}
+</style>
+<main><header><span>FENMERE</span><span>O2C / DISCOVERY</span></header>
+<h1>What is faster review worth?</h1>
+<p>Change the pilot assumptions to estimate monthly capacity and payback. These are illustrative figures. Replace them with measured results before making a spending decision.</p>
+<section><form id="inputs"><label>Documents per month<input type="number" value="1000" min="0" max="1000000" required></label>
+<label>Minutes per document<input type="number" value="6" min="0" max="600" step="any" required></label>
+<label>Time reduction (%)<input type="number" value="60" min="0" max="100" step="any" required></label>
+<label>Value per hour (£)<input type="number" value="25" min="0" max="100000" step="any" required></label>
+<label>Capacity put to use (%)<input type="number" value="100" min="0" max="100" step="any" required></label>
+<label>Monthly operating cost (£)<input type="number" value="200" min="0" max="1000000" step="any" required></label>
+<label>One-off project cost (£)<input type="number" value="2600" min="0" max="10000000" step="any" required></label>
+<button type="reset">Reset example</button></form>
+<article aria-live="polite">Estimated monthly net value<strong id="value"></strong><dl><dt>Hours released</dt><dd id="hours"></dd><dt>Capacity value used</dt><dd id="gross"></dd><dt>Estimated payback</dt><dd id="months"></dd><dt>Net first-year value</dt><dd id="year"></dd></dl>
+<p>Released hours only create economic value if the team can use them. Treat payroll savings separately. Operating costs should include human review, software, model fees and ongoing support.</p></article></section>
+<small>Local calculator · GBP · No data is sent or saved. Payback assumes stable monthly volume and starts after deployment.</small></main>
+<script>
+const el=id=>document.getElementById(id);
+const gbp=x=>new Intl.NumberFormat('en-GB',{style:'currency',currency:'GBP'}).format(x);
+function calculate(){
+ const fields=[...document.querySelectorAll('input')];
+ if(fields.some(f=>!f.validity.valid)){for(const id of ['hours','value','gross','year','months'])el(id).textContent='—';return}
+ const [count,mins,rate,wage,use,cost,fee]=fields.map(f=>f.valueAsNumber);
+ const hours=count*mins/60*rate/100,gross=hours*wage*use/100,net=gross-cost;
+ el('hours').textContent=hours.toFixed(1);el('gross').textContent=gbp(gross);el('value').textContent=gbp(net);
+ el('months').textContent=net>0?(fee/net).toFixed(1)+' months':'No payback';el('year').textContent=gbp(12*net-fee);
+}
+el('inputs').oninput=calculate;el('inputs').onreset=()=>setTimeout(calculate,0);el('inputs').onsubmit=e=>e.preventDefault();calculate();
+</script></html>

@@ -1,6 +1,8 @@
 # Revenue Systems & GTM Engineering Portfolio
 
-I build systems that help sales teams decide which leads to pursue, who owns the next step and when a customer request is ready for an order. This portfolio follows those decisions from the first product signal to the ERP review desk.
+I build systems that help sales teams decide which leads to pursue, who owns the next step and when a customer request is ready for an order. This portfolio follows those decisions from the first product signal through order approval, invoicing and settlement.
+
+**[P03 · Interactive Order to Cash case study](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/order-to-cash/)** — A £342 receipt matches one invoice exactly. The customer instructed a £100 / £242 split. Try both allocations and see why the total receivable can look right while both invoice balances are wrong.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Focus](https://img.shields.io/badge/focus-Revenue_Systems-1f2937)
@@ -39,6 +41,7 @@ The two numbers have different jobs. **F15** identifies the product. **50** is t
 
 | System | Revenue problem | Core stack | Primary capability |
 |---|---|---|---|
+| [P03 · Order to Cash](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/order-to-cash/) | A receipt matches the wrong invoice allocation | ERPNext, Python, n8n, Power BI, QuickBooks | [Review test results](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/order-to-cash/#evidence) |
 | [P02 · AI Opportunity to Order](#p02-ai-opportunity-to-order) | A purchase order conflicts with an approved quote | Python, ERPNext | Line comparison, controlled release and reconciliation |
 | [AI Voice Gateway](#ai-voice-gateway) | Spoken model numbers and quantities can be confused | Python, PostgreSQL, browser audio | Read-back, corrections, operator review and duplicate prevention |
 | [P1 — Product-Led Revenue Qualification & Sales Handoff](https://github.com/mahdi-eqbal/p1-product-led-revenue-system) | Product signals do not become reliable sales action | HubSpot, n8n, PostgreSQL/Supabase, APIs, JavaScript | Identity resolution, qualification, deal guards, and sales handoff |

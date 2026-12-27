@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>Order to Cash | Fenmere · Mahdi Eqbal</title>
+<meta name="description" content="Follow two HVAC orders from delivery to settlement. Compare a £342 amount match with the customer's actual payment instructions.">
+<link rel="canonical" href="https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/order-to-cash/">
+<meta property="og:title" content="Which invoice did £342 pay? | Mahdi Eqbal">
+<meta property="og:url" content="https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/order-to-cash/">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4ee;color:#112f33;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,header{width:min(1120px,93%);margin:auto}header,nav,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:20px 0;border-bottom:1px solid #cad4cc}header b{font-size:20px;letter-spacing:.14em}small,label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:650}
+h1{font:normal clamp(33px,4.4vw,62px)/1.08 Georgia;margin:24px 0 10px;letter-spacing:-.035em}
+p{margin:8px 0 18px}button,a{font:inherit;color:inherit}button{background:white;border:1px solid #b3c6bf;border-radius:9px;cursor:pointer;padding:12px;font-weight:600;flex:1}button[aria-pressed=true]{background:#103e43;color:white;border-color:#103e43}
+button:hover{box-shadow:0 0 0 2px #71c2aa}nav{margin:24px 0 14px}
+article,aside,details{background:white;border:1px solid #d6ded9;border-radius:16px;padding:clamp(16px,2vw,28px);min-width:0}
+.grid{display:grid;grid-template-columns:1.65fr 1fr;gap:16px}aside{background:#103e43;color:#fff;border:0}h2{font-size:20px;margin:0 0 12px}strong{font-size:clamp(32px,4vw,52px);display:block;letter-spacing:-.035em}aside small{color:#a6e1cf}aside p{color:#e1efec}hr{border:0;border-top:1px solid #487074;margin:16px 0}
+.line{padding:16px 0;border-top:1px solid #e0e6e0}.bar{background:#e4e9e5;border-radius:8px;height:14px;overflow:hidden;margin:12px 0}.bar div{height:100%;background:#118273}.sub{font-size:14px;color:#405e60}.warning{color:#8c380b;background:#fff3d7;border-radius:8px;padding:12px}
+details{margin:16px 0}summary{cursor:pointer;font-weight:650}footer{margin:24px 0 40px}a{color:#09675f;text-underline-offset:4px}input{width:18px;height:18px;vertical-align:middle;accent-color:#12665b}label{cursor:pointer;letter-spacing:0;text-transform:none;font-size:14px}#proof p{overflow-wrap:anywhere}
+@media(max-width:760px){.grid{grid-template-columns:1fr}nav{gap:5px}button{font-size:13px;padding:10px 4px}header small{font-size:10px}.row{gap:5px}.sub{font-size:13px}}
+#evidence{margin:40px 0 20px;scroll-margin:20px}#evidence h2{font:normal clamp(27px,3vw,39px) Georgia;margin:8px 0 18px}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}
+.notes article{background:#fff;border:1px solid #cad4cc;padding:20px;border-radius:14px}
+.notes h3{margin:0 0 8px;color:#116357}.notes p{font-size:15px;margin:0}header a,#evidence a{text-underline-offset:4px}
+</style>
+<header><a href="../../">← Mahdi Eqbal · Portfolio</a><b>◩ FENMERE</b><small>HVAC Distribution &nbsp; / &nbsp; UK · GBP · Simulation</small><a href="#evidence">P03 · Order to Cash ↓</a></header>
+<main><h1>Which invoice did £342 pay?</h1>
+<p>The receipt matches one invoice exactly. The customer asked us to split it across two. Explore what happens to each balance.</p>
+<nav aria-label="Settlement timeline"><button>01 · Invoiced</button><button>02 · First receipt</button><button>03 · Settled</button></nav>
+<div class="grid"><article><div class="row"><h2 id="heading"></h2><small>Gross · incl. VAT</small></div>
+<div id="lines"></div><div id="choice"><label><input type="checkbox" id="wrong"> Compare with an amount-only match</label></div>
+<div id="warn" hidden class="warning">Illustration only. The total still agrees, but the wrong invoice is closed. The second remittance would exceed its open balance.</div></article>
+<aside aria-live="polite"><small>Outstanding receivables</small><strong id="balance"></strong>
+<div class="row"><span>Gross invoiced</span><b>£1,026</b></div>
+<div class="row"><span>Cash applied to date</span><b id="applied"></b></div><hr>
+<small id="status"></small><p id="story"></p><b id="delta"></b></aside></div>
+<section id="evidence"><small>Engineering evidence · Saved test runs</small>
+<h2>How I checked the allocation</h2>
+<div class="notes"><article><h3>01 / Trace both orders</h3><p>I carried two orders from <a href="../opportunity-to-order/">Opportunity to Order</a> through delivery and invoicing in an isolated ERPNext environment. After each receipt, I checked each invoice balance. A correct total alone would hide the wrong allocation.</p></article>
+<article><h3>02 / Hold exceptions</h3><p>In four n8n cases, two went to review. Missing payment instructions and a previously posted receipt were held. I tested OpenAI for extraction. Python checks the amounts before approval. Replaying the completed cycle left balances unchanged.</p></article>
+<article><h3>03 / Verify independently</h3><p>Power BI Desktop used DirectQuery against local PostgreSQL for review status. In a separate US QuickBooks sandbox, a $342 split left $684 open. That check covered payment allocation only. Bank reconciliation was outside the QuickBooks test.</p></article></div>
+<p>This interactive replay uses fictional records. <a href="../../#contact">Discuss a pilot with me</a></p></section>
+<details><summary>Trace the orders, invoices and bank entries</summary><div id="proof"></div>
+<p>Two synthetic orders were read from the P02 lab. A disposable ERPNext copy recorded simulated deliveries, invoices and payments. n8n routed the evidence. Python checked allocations and two simulated roles exercised approval. The final receipt was replayed without changing the ledger.</p>
+<p>These are saved test results. No bank connection, live customer data or production posting is involved.</p></details>
+<details><summary>Plan a pilot with your finance team</summary><p>Start with a redacted bank export, remittance notes and open invoices for one entity and currency. Agree who approves exceptions. Run in parallel with the current process and compare invoice balances, unexplained differences and review time before considering posting access.</p></details>
+<footer><a href="Collections.html">December case · Disputes ↗</a><a href="Pilot-ROI.html">Estimate pilot value ↗</a><a href="Pilot-brief.html">Plan a pilot ↗</a></footer>
+</main>
+<script>
+const d={"stages": [{"invoices": [{"p02": "SAL-ORD-2026-00003", "po": "PO-DEC327", "sales_order": "SAL-ORD-2026-00003", "delivery": "MAT-DN-2026-00003", "invoice": "ACC-SINV-2026-00003", "gross": 68400, "net": 57000, "vat": 11400, "due": "2027-03-07", "remaining": 68400}, {"p02": "SAL-ORD-2026-00002", "po": "PO-P02-BETA01", "sales_order": "SAL-ORD-2026-00004", "delivery": "MAT-DN-2026-00004", "invoice": "ACC-SINV-2026-00004", "gross": 34200, "net": 28500, "vat": 5700, "due": "2027-03-07", "remaining": 34200}], "payments": [], "ar": 102600, "subledger": {"ACC-SINV-2026-00003": 68400, "ACC-SINV-2026-00004": 34200}, "stock": {"FAN-125-EC": 0.0, "FIL-592-F50": 0.0}}, {"invoices": [{"p02": "SAL-ORD-2026-00003", "po": "PO-DEC327", "sales_order": "SAL-ORD-2026-00003", "delivery": "MAT-DN-2026-00003", "invoice": "ACC-SINV-2026-00003", "gross": 68400, "net": 57000, "vat": 11400, "due": "2027-03-07", "remaining": 58400}, {"p02": "SAL-ORD-2026-00002", "po": "PO-P02-BETA01", "sales_order": "SAL-ORD-2026-00004", "delivery": "MAT-DN-2026-00004", "invoice": "ACC-SINV-2026-00004", "gross": 34200, "net": 28500, "vat": 5700, "due": "2027-03-07", "remaining": 10000}], "payments": [{"payment": "ACC-PAY-2026-00002", "bank": "ACC-BTN-2026-00002", "status": "Reconciled", "amount": 34200, "allocations": {"ACC-SINV-2026-00003": 10000, "ACC-SINV-2026-00004": 24200}}], "ar": 68400, "subledger": {"ACC-SINV-2026-00003": 58400, "ACC-SINV-2026-00004": 10000}, "stock": {"FAN-125-EC": 0.0, "FIL-592-F50": 0.0}}, {"invoices": [{"p02": "SAL-ORD-2026-00003", "po": "PO-DEC327", "sales_order": "SAL-ORD-2026-00003", "delivery": "MAT-DN-2026-00003", "invoice": "ACC-SINV-2026-00003", "gross": 68400, "net": 57000, "vat": 11400, "due": "2027-03-07", "remaining": 0}, {"p02": "SAL-ORD-2026-00002", "po": "PO-P02-BETA01", "sales_order": "SAL-ORD-2026-00004", "delivery": "MAT-DN-2026-00004", "invoice": "ACC-SINV-2026-00004", "gross": 34200, "net": 28500, "vat": 5700, "due": "2027-03-07", "remaining": 0}], "payments": [{"payment": "ACC-PAY-2026-00002", "bank": "ACC-BTN-2026-00002", "status": "Reconciled", "amount": 34200, "allocations": {"ACC-SINV-2026-00003": 10000, "ACC-SINV-2026-00004": 24200}}, {"payment": "ACC-PAY-2026-00003", "bank": "ACC-BTN-2026-00003", "status": "Reconciled", "amount": 68400, "allocations": {"ACC-SINV-2026-00003": 58400, "ACC-SINV-2026-00004": 10000}}], "ar": 0, "subledger": {"ACC-SINV-2026-00003": 0, "ACC-SINV-2026-00004": 0}, "stock": {"FAN-125-EC": 0.0, "FIL-592-F50": 0.0}}]}, el=id=>document.getElementById(id),money=n=>'£'+(n/100).toLocaleString('en-GB',{maximumFractionDigits:2});
+const steps=[...document.querySelectorAll('button')];
+function draw(i){
+ const bad=i===1&&el('wrong').checked,s=d.stages[i],open=d.stages[0].ar;
+ steps.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)));
+ el('heading').textContent=['05 Feb · Delivered & invoiced','10 Feb · £342 received','12 Feb · £684 received'][i];
+ el('choice').hidden=i!==1;el('warn').hidden=!bad;
+ el('lines').innerHTML=s.invoices.map((r,k)=>{
+ const left=bad?(k?0:r.gross):r.remaining, paid=r.gross-left, part=bad?(k?34200:0):i?s.payments[i-1].allocations[r.invoice]:0;
+ return '<div class="line"><div class="row"><b>'+r.po+'</b><b>'+money(left)+' open</b></div><div class="sub">'+r.invoice+' · '+money(r.gross)+'</div><div class="bar"><div style="width:'+100*paid/r.gross+'%"></div></div><div class="row sub"><span>Applied this step '+money(part)+'</span><span>Paid to date '+money(paid)+'</span></div></div>'}).join('');
+ el('balance').textContent=money(s.ar);el('applied').textContent=money(open-s.ar);
+ el('status').textContent=bad?'Hypothetical · blocked':['Two deliveries','Remittance verified','Both receipts reconciled'][i];
+ el('story').textContent=bad?'The smaller invoice appears paid. In fact, the customer still owes £100 on it.':['Both orders are due on 7 March 2027. Issuing the invoices creates receivables. No cash has arrived.','The customer allocated £100 to the larger invoice and £242 to the smaller one. Both remain open.','The second receipt clears £584 and £100 respectively. Repeating it creates no additional payment.'][i];
+ el('delta').textContent=bad?'£100 misallocated':'Ledger difference '+money(s.ar-Object.values(s.subledger).reduce((a,b)=>a+b,0));
+}
+steps.forEach((b,k)=>b.onclick=()=>{el('wrong').checked=false;draw(k)});
+el('wrong').onchange=()=>draw(1);draw(1);
+const end=d.stages[2];for(const text of [...end.invoices.map(r=>[r.po,r.p02,r.delivery,r.invoice].join(' → ')),...end.payments.map(p=>[money(p.amount),p.payment,p.bank,p.status].join(' · '))]){const p=document.createElement('p');p.textContent=text;el('proof').append(p)}
+</script></html>
