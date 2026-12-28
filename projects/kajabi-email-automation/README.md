@@ -1,6 +1,6 @@
 # Kajabi Lead Capture & Email Nurturing — Workflow Lab Academy
 
-**[View the customer-facing case study](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/kajabi-email-automation/)** · **[Explore the guided workflow](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/kajabi-email-automation/demo.html)** · **[Main portfolio](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/)**
+**[View the customer-facing case study](https://portfolio.gtmflow.co.uk/projects/kajabi-email-automation/)** · **[Explore the guided workflow](https://portfolio.gtmflow.co.uk/projects/kajabi-email-automation/demo.html)** · **[Main portfolio](https://portfolio.gtmflow.co.uk/)**
 
 **[Watch the narrated visual overview](https://youtu.be/pZIc1UYPD8c)** (illustrated workflow explanation, not a recording of the Kajabi UI)
 
@@ -62,9 +62,9 @@ See the [public-safe QA record](QA-VERIFICATION.md) for the verified result, evi
 ## Customer-facing review
 
 - [Narrated project overview on YouTube](https://youtu.be/pZIc1UYPD8c) — illustrated walkthrough, not a platform screen capture
-- [Visual project summary](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/kajabi-email-automation/)
+- [Visual project summary](https://portfolio.gtmflow.co.uk/projects/kajabi-email-automation/)
 - [QA verification: Day 0 inbox receipt](QA-VERIFICATION.md)
-- [Interactive explanatory walkthrough](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/kajabi-email-automation/demo.html)
+- [Interactive explanatory walkthrough](https://portfolio.gtmflow.co.uk/projects/kajabi-email-automation/demo.html)
 
 The interactive walkthrough is a **static browser simulation**. It neither submits to Kajabi nor collects visitor information. It is provided to make the routing design easy to inspect without granting access to a private test account.
 

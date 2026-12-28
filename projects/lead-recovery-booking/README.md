@@ -4,13 +4,13 @@
 
 An independent HighLevel prototype for local service businesses. It records quote requests and channel consent, uses AI to ask an intake question, helps customers book, and rechecks queued follow-up after customer activity.
 
-[Published portfolio case study](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/lead-recovery-booking/)
+[Published portfolio case study](https://portfolio.gtmflow.co.uk/projects/lead-recovery-booking/)
 
 | Audience | Walkthrough | Guide |
 | --- | --- | --- |
 | Service businesses | [YouTube](https://youtu.be/sS4sKWWhOnU) | [Service-business guide (PDF)](guides/Lead-Recovery-Booking-Service-Business.pdf) |
 | HighLevel agencies | [YouTube](https://youtu.be/IDbfLEw6QUw) | [Agency guide (PDF)](guides/Lead-Recovery-Booking-Agency.pdf) |
-| Engineers and automation specialists | [Technical evidence on the portfolio](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/lead-recovery-booking/#evidence) | [Technical guide (PDF)](guides/Lead-Recovery-Booking-Technical.pdf) |
+| Engineers and automation specialists | [Technical evidence on the portfolio](https://portfolio.gtmflow.co.uk/projects/lead-recovery-booking/#evidence) | [Technical guide (PDF)](guides/Lead-Recovery-Booking-Technical.pdf) |
 
 ## Workflow
 
