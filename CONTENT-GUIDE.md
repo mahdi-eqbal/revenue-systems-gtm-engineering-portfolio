@@ -14,10 +14,10 @@ Keep the existing repository's `favicon.svg` and `og.png` when replacing the old
 
 ## Adding new material
 
-Update **only** `content/catalog.js` for normal content changes:
+Edit `content/catalog.js` for card and filter changes. Keep the corresponding case page, `projects/index.html`, README and sitemap in sync. Preserve public QR paths. The first seven projects and first six videos appear before expansion. Verify tool names against test records.
 
 - `projects`: documented system case studies with GitHub repo, evidence and optional video link.
-- `videos`: YouTube walkthrough links and matching `i.ytimg.com` thumbnails.
+- `videos`: YouTube links, local covers or matching thumbnails. Set group to Business, Partners or Engineering.
 - `slices`: focused components inside existing builds. Do not describe them as standalone projects unless they genuinely are.
 - `posts`: selected public LinkedIn posts. Use the direct post URL and a short original summary.
 

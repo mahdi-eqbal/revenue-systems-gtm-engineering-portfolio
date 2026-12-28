@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src 'self';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
-<title>Order to Cash | Fenmere · Mahdi Eqbal</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src 'self';style-src 'self' 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>Order to Cash | Fenmere · Mahdi Eqbal</title><link rel="stylesheet" href="../../case-study.css"><meta property="og:image" content="https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/order-to-cash/Direct_Client.png"><meta property="og:description" content="Compare two allocations of one receipt, then check what happens when the final payment is processed twice.">
 <meta name="description" content="Follow two HVAC orders from delivery to settlement. Compare a £342 amount match with the customer's actual payment instructions.">
 <link rel="canonical" href="https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/order-to-cash/">
 <meta property="og:title" content="Which invoice did £342 pay? | Mahdi Eqbal">
@@ -49,6 +49,7 @@ details{margin:16px 0}summary{cursor:pointer;font-weight:650}footer{margin:24px 
 <p>Two synthetic orders were read from the P02 lab. A disposable ERPNext copy recorded simulated deliveries, invoices and payments. n8n routed the evidence. Python checked allocations and two simulated roles exercised approval. The final receipt was replayed without changing the ledger.</p>
 <p>These are saved test results. No bank connection, live customer data or production posting is involved.</p></details>
 <details><summary>Plan a pilot with your finance team</summary><p>Start with a redacted bank export, remittance notes and open invoices for one entity and currency. Agree who approves exceptions. Run in parallel with the current process and compare invoice balances, unexplained differences and review time before considering posting access.</p></details>
+<div class="me-summary" id="implementation"><div class="me-title">MAHDI EQBAL &nbsp; / &nbsp; ENGINEERING LAB</div><div class="me-grid"><div><strong>Business problem</strong><p>A receipt exactly matches one invoice, but the customer split it across two.</p></div><div><strong>Evidence and limits</strong><p>The February lab settled two invoices and replayed the last receipt without changing balances. The US QuickBooks sandbox tested allocation only. Bank reconciliation was checked in ERPNext.</p></div></div><strong>Tools used</strong><div class="me-tags"><span>ERPNext</span><span>n8n</span><span>Python</span><span>OpenAI API</span><span>PostgreSQL</span><span>Power BI</span><span>QuickBooks Sandbox</span><span>FastAPI</span><span>Windows OCR</span><span>Excel</span><span>REST API</span><span>OAuth 2.0</span><span>DAX</span><span>Power Query</span><span>Docker</span><span>Hypothesis</span><span>Git</span><span>GitHub</span></div><div class="me-links"><a href="../../#systems">All projects →</a><a href="../opportunity-to-order/">AI-assisted quoting →</a><a href="mailto:m.mahdi.eqbal@gmail.com?subject=order-to-cash">Discuss this workflow →</a></div></div>
 <footer><a href="Collections.html">December case · Disputes ↗</a><a href="Pilot-ROI.html">Estimate pilot value ↗</a><a href="Pilot-brief.html">Plan a pilot ↗</a></footer>
 </main>
 <script>

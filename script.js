@@ -15,27 +15,33 @@
   const link = (url, label, className) => {
     const el = E('a', className, label);
     el.href = url;
-    el.target = '_blank';
+    if (/^https?:/.test(url)) el.target = '_blank';
     el.rel = 'noopener noreferrer';
     return el;
   };
   const append = (parent, ...nodes) => { nodes.forEach(node => parent.append(node)); return parent; };
 
+  $('#total-projects').textContent=data.projects.length+' projects';
+  $('#total-videos').textContent=data.videos.length+' videos';
   data.projects.forEach(p => {
     const isProduct = p.kind === 'product';
     const card = E('article','project ' + p.accent + (isProduct ? ' featured-product' : ''));
     const header = E('div','project-header');
     append(header,E('span','project-num',p.number),E('span','',p.category));
     if (isProduct) header.append(E('span','product-status','PRODUCT IN DEVELOPMENT · SYNTHETIC DEMO'));
+    card.dataset.group=p.group;
     const heading = E('h3','',p.title);
+    const status = E('span','case-status',p.status);
     const description = E('p','',p.description);
     const list = E('ul');
     p.built.forEach(point => list.append(E('li','',point)));
     const tags = E('div','chips');
-    p.tools.forEach(name => tags.append(E('span','chip',name)));
+    p.tools.slice(0,6).forEach(name => tags.append(E('span','chip',name)));
+    if (p.tools.length>6) tags.append(link(p.repo+'#implementation','+'+(p.tools.length-6)+' tools','chip'));
+    if(!isProduct) header.append(status);
     const actions = E('div','project-actions');
     if (p.preview) actions.append(link(p.preview,'Explore interactive preview ↗','preview-link'));
-    append(actions,link(p.repo,'View case study ↗'),link(p.evidence,'Review evidence ↗'));
+    append(actions,link(p.repo,'Case study →'),link(p.evidence,'Evidence ↗'));
     if (p.video) actions.append(link(p.video,'Watch demo ↗'));
     if (isProduct) {
       const summary = E('div','featured-copy');
@@ -51,11 +57,12 @@
 
   data.videos.forEach(v => {
     const card = E('article','video-card');
+    card.dataset.group=v.group;
     const mediaLink = link(v.video,'','video-media');
     mediaLink.setAttribute('aria-label','Watch or download ' + v.title);
     const img = E('img');
     if (v.thumb) img.src = v.thumb;
-    img.alt = 'Video preview for ' + v.title;
+    img.alt = '';
     img.loading = 'lazy';
     img.referrerPolicy = 'no-referrer';
     img.onerror = () => { img.remove(); };
@@ -81,6 +88,44 @@
     append(card,E('span','type',p.type),E('h3','',p.title),E('p','',p.description),foot);
     $('#post-grid').append(card);
   });
+  const tool = $('#tool-filter');
+  const standard = s => s.replace(/ Sandbox$| \(delivery test\)$/,'').replace(/^REST APIs$/,'REST API').replace(/^OpenAI API$/,'OpenAI');
+  const options = [...new Set(data.projects.flatMap(p=>p.tools.map(standard)))].sort((a,b)=>a.localeCompare(b));
+  options.forEach(t=>tool.add(new Option(t,t)));
+  function filter(prefix,items,grid) {
+    const menu=$('#'+prefix+'-filter'), count=$('#'+prefix+'-count');
+    const cards=[...$(grid).children];
+    const project=prefix==='work';
+    const more=$('#'+prefix+'-more');
+    let expanded=false;
+    const update=()=>{
+      const limit=project?7:6;
+      const filtered=menu.value!=='all'||(project&&tool.value!=='all');
+      more.hidden=filtered||items.length<=limit;
+      more.textContent=expanded?'Show fewer':'Show all '+items.length+(project?' projects':' videos');
+      more.setAttribute('aria-expanded',String(expanded));
+      let shown=0;
+      cards.forEach((card,i)=>{
+        const match=(menu.value==='all'||items[i].group===menu.value) &&
+          (!project||tool.value==='all'||items[i].tools.map(standard).includes(tool.value));
+        card.hidden=!match||(!filtered&&!expanded&&shown>=limit);
+        if(!card.hidden) shown++;
+      });
+      count.textContent=shown ? shown+' of '+cards.length : 'No matches. Reset to see all projects.';
+    };
+    menu.closest('.filters').hidden=false;
+    more.onclick=()=>{
+      expanded=!expanded;update();
+      if(expanded) cards[project?7:6].querySelector('a')?.focus();
+      else menu.focus();
+    };
+    menu.addEventListener('change',update);
+    if(project)tool.addEventListener('change',update);
+    $('#'+prefix+'-reset').onclick=()=>{expanded=false;menu.value='all';if(project)tool.value='all';update();};
+    update();
+  }
+  filter('work',data.projects,'#project-grid');
+  filter('watch',data.videos,'#video-grid');
   const toggle = $('[data-menu]');
   const nav = $('[data-nav]');
   const close = () => { toggle?.setAttribute('aria-expanded','false');nav?.classList.remove('open'); };

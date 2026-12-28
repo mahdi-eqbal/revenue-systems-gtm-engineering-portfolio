@@ -1,0 +1,18 @@
+.me-summary,.me-story{font:16px/1.6 "Segoe UI",system-ui,sans-serif;color:#142e43;text-align:left;letter-spacing:normal}
+.me-summary{display:block;box-sizing:border-box;width:min(100%,1080px);margin:44px auto 28px;background:#f3f8fb;border:1px solid #c7d9e2;border-radius:20px;padding:clamp(18px,4vw,40px);overflow-wrap:anywhere}
+.me-summary .me-title,.me-story small{color:#10695f;font:bold 13px/1.6 system-ui;letter-spacing:.07em}
+.me-summary strong,.me-story .me-grid strong{display:block;color:#102637;font:bold 19px/1.45 system-ui;text-transform:none;letter-spacing:normal}
+.me-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px;margin:24px 0}
+.me-summary .me-grid p{color:#334e61;font:16px/1.65 "Segoe UI",system-ui;margin:6px 0;max-width:none}
+.me-tags,.me-links{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.me-summary .me-tags span{font:600 14px/1.5 system-ui;color:#193e57;background:white;border:1px solid #bfd4e0;padding:5px 11px;border-radius:8px}
+.me-summary .me-links,.me-story .me-links{margin:24px 0 0;gap:10px 24px}
+.me-summary .me-links a,.me-story a{color:#065e59;text-decoration:underline;text-underline-offset:4px;padding:6px 0;font:600 16px/1.5 system-ui;background:none;border:0}
+.me-story{background:#fff;margin:auto;padding:0 6vw 32px;max-width:1040px}
+.me-story header{display:flex;justify-content:space-between;padding:18px 0;border-bottom:1px solid #d5e0e6;margin-bottom:54px}
+.me-story h1{font-size:clamp(36px,6vw,72px);line-height:1.04;letter-spacing:-.05em;max-width:22ch;margin:18px 0}
+.me-story main>p{font-size:21px;max-width:65ch;color:#375368}
+.me-story ol{padding:0;list-style:none;counter-reset:step;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.me-story li,.me-story .phrase{counter-increment:step;padding:23px;border-radius:14px;color:#eff8ff;background:#102537}
+.me-story li:before{display:block;content:counter(step,decimal-leading-zero);color:#92e7cc;margin-bottom:15px;font-weight:bold}
+.me-story .phrase{font-size:28px}.me-story a:focus-visible,.me-summary a:focus-visible{outline:3px solid #d58118;outline-offset:4px}

@@ -24,3 +24,32 @@
 .erp-feature h2{font-size:clamp(28px,3vw,44px);line-height:1.1;margin:14px 0}
 .erp-feature a.inline-link{display:inline-block;margin-top:12px}
 @media(max-width:740px){.erp-feature{grid-template-columns:1fr;gap:24px;padding-top:40px}}
+
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #f6c587;outline-offset:5px}
+.routes,.filters{display:flex;flex-wrap:wrap;gap:16px}
+.routes{margin-top:42px}
+.routes a{flex:1 1 270px;background:var(--panel);border:1px solid var(--stroke);border-radius:16px;padding:24px;display:grid;align-content:start;gap:10px}
+.routes a:hover{border-color:var(--accent)}
+.routes b,.case-status,.flow-foot a{color:var(--accent)}
+.routes b,.case-status{font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.routes strong{font-size:20px;line-height:1.35}
+.routes span,.filters,.small-context{color:#bdcbdb}
+.filters{align-items:center;margin:22px 0 32px}
+.filters label{display:flex;align-items:center;gap:10px;font-weight:600;min-width:0}
+.filters select,.filters button{min-width:0;max-width:100%;font:inherit;color:var(--ink);background:#15283c;border:1px solid #68829d;border-radius:9px;padding:10px 14px;cursor:pointer}
+.filters button{color:var(--accent)}
+.project-header{flex-wrap:wrap;gap:9px}
+.project-header .case-status{margin-left:auto}
+.project-actions{flex-wrap:wrap}
+.chips a{text-decoration:underline}
+.flow-foot a{text-decoration:underline;text-underline-offset:4px}
+.contact-links a,.project h3,.video-top{overflow-wrap:anywhere}
+.video-top{flex-wrap:wrap}
+@media(max-width:640px){.filters label{width:100%;justify-content:space-between}.filters select{width:76%}.hero h1{font-size:clamp(36px,10vw,50px)}.hero{padding-top:45px}.project-header .case-status{margin-left:0}.contact-links .btn{font-size:14px;padding:12px}.tool-line{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+.monogram{display:inline-flex;align-items:center;justify-content:center}
+.expand-list{display:block;margin:30px auto 0;border:1px solid #6f9a92;border-radius:10px;padding:12px 24px;font:600 16px system-ui;color:#b9f4dc;background:#102e31;cursor:pointer}
+.expand-list:hover{background:#1d4746}.expand-list[hidden]{display:none}
+@media(min-width:801px) and (max-width:1000px){.wordmark small{display:none}.nav-list{gap:10px}}
