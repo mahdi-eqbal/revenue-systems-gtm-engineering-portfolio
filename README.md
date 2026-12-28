@@ -4,6 +4,8 @@ I build systems that help sales teams decide which leads to pursue, who owns the
 
 **[P03 · Interactive Order to Cash case study](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/order-to-cash/)** — A £342 receipt matches one invoice exactly. The customer instructed a £100 / £242 split. Try both allocations and see why the total receivable can look right while both invoice balances are wrong.
 
+**Watch P03 on YouTube** · [Finance teams (1:38)](https://youtu.be/-kk_AoO9QhE) · [Agency partners (2:14)](https://youtu.be/B0h8HozGubQ) · [Engineering (5:30)](https://youtu.be/ApX3j1j1mL0) · [YouTube Short (0:57)](https://youtube.com/shorts/0YFakCzewPk?feature=share)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Focus](https://img.shields.io/badge/focus-Revenue_Systems-1f2937)
 ![Discipline](https://img.shields.io/badge/discipline-GTM_Engineering-0f766e)

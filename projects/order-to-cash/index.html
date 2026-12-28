@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src 'self';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
 <title>Order to Cash | Fenmere · Mahdi Eqbal</title>
 <meta name="description" content="Follow two HVAC orders from delivery to settlement. Compare a £342 amount match with the customer's actual payment instructions.">
 <link rel="canonical" href="https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/order-to-cash/">
@@ -22,8 +22,8 @@ details{margin:16px 0}summary{cursor:pointer;font-weight:650}footer{margin:24px 
 .notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}
 .notes article{background:#fff;border:1px solid #cad4cc;padding:20px;border-radius:14px}
 .notes h3{margin:0 0 8px;color:#116357}.notes p{font-size:15px;margin:0}header a,#evidence a{text-underline-offset:4px}
-</style>
-<header><a href="../../">← Mahdi Eqbal · Portfolio</a><b>◩ FENMERE</b><small>HVAC Distribution &nbsp; / &nbsp; UK · GBP · Simulation</small><a href="#evidence">P03 · Order to Cash ↓</a></header>
+#videos{margin:38px 0}.films{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,238px),1fr));gap:16px}.films a{display:flex;flex-direction:column;background:white;border-radius:14px;overflow:hidden;text-decoration:none;border:1px solid #cad4cc}.films a:hover{border-color:#116357}.films img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#e4edfb}.films small{margin:14px 14px 5px;color:#116357}.films b{margin:0 14px 18px;font-size:17px;line-height:1.35}</style>
+<header><a href="../../">← Mahdi Eqbal · Portfolio</a><b>◩ FENMERE</b><small>HVAC Distribution &nbsp; / &nbsp; UK · GBP · Simulation</small><a href="#evidence">P03 · Order to Cash ↓</a><a href="#videos">Watch videos ↓</a></header>
 <main><h1>Which invoice did £342 pay?</h1>
 <p>The receipt matches one invoice exactly. The customer asked us to split it across two. Explore what happens to each balance.</p>
 <nav aria-label="Settlement timeline"><button>01 · Invoiced</button><button>02 · First receipt</button><button>03 · Settled</button></nav>
@@ -34,6 +34,11 @@ details{margin:16px 0}summary{cursor:pointer;font-weight:650}footer{margin:24px 
 <div class="row"><span>Gross invoiced</span><b>£1,026</b></div>
 <div class="row"><span>Cash applied to date</span><b id="applied"></b></div><hr>
 <small id="status"></small><p id="story"></p><b id="delta"></b></aside></div>
+<section id="videos"><h2>Watch the case study on YouTube</h2><div class="films"><a href="https://youtu.be/-kk_AoO9QhE" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="Direct_Client.png" alt=""><small>Finance teams · 1:38 ↗</small><b>Why chase a customer who already paid?</b></a>
+<a href="https://youtu.be/B0h8HozGubQ" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="Agency.png" alt=""><small>Agency partners · 2:14 ↗</small><b>Did the payment post before the timeout?</b></a>
+<a href="https://youtu.be/ApX3j1j1mL0" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="Technical_Walkthrough.png" alt=""><small>Engineering · 5:30 ↗</small><b>How do you catch a balanced but incorrect split?</b></a>
+<a href="https://youtube.com/shorts/0YFakCzewPk?feature=share" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="LinkedIn.png" alt=""><small>YouTube Short · 0:57 ↗</small><b>One payment, two invoices</b></a>
+</div></section>
 <section id="evidence"><small>Engineering evidence · Saved test runs</small>
 <h2>How I checked the allocation</h2>
 <div class="notes"><article><h3>01 / Trace both orders</h3><p>I carried two orders from <a href="../opportunity-to-order/">Opportunity to Order</a> through delivery and invoicing in an isolated ERPNext environment. After each receipt, I checked each invoice balance. A correct total alone would hide the wrong allocation.</p></article>
