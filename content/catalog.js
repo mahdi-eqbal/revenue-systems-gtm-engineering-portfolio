@@ -143,10 +143,15 @@ window.PORTFOLIO = {
       tools: ['ERPNext','Python','n8n','PostgreSQL','Power BI','QuickBooks'],
       repo: './projects/order-to-cash/',
       evidence: './projects/order-to-cash/#evidence',
-      video: null, accent: 'amber'
+      video: 'https://youtu.be/-kk_AoO9QhE', accent: 'amber'
     },
   ],
   videos: [
+    {"id": "p03-direct_client", "type": "Finance teams · 1:38", "duration": "1:38", "title": "Why chase a customer who already paid?", "description": "Trace a payment from the buyer’s note to the overdue balance and see what happens when the buyer disputes part of it.", "video": "https://youtu.be/-kk_AoO9QhE", "thumb": "./projects/order-to-cash/Direct_Client.png", "related": "P03"},
+    {"id": "p03-agency", "type": "Agency partners · 2:14", "duration": "2:14", "title": "Did the payment post before the timeout?", "description": "See how an implementation partner can test a lost response, verify the voucher and hand over evidence.", "video": "https://youtu.be/B0h8HozGubQ", "thumb": "./projects/order-to-cash/Agency.png", "related": "P03"},
+    {"id": "p03-technical_walkthrough", "type": "Engineering · 5:30", "duration": "5:30", "title": "How do you catch a balanced but incorrect split?", "description": "Inspect AI extraction tests, approval checks, duplicate prevention and independent ERPNext readback.", "video": "https://youtu.be/ApX3j1j1mL0", "thumb": "./projects/order-to-cash/Technical_Walkthrough.png", "related": "P03"},
+    {"id": "p03-linkedin", "type": "YouTube Short · 0:57", "duration": "0:57", "title": "One payment, two invoices", "description": "Follow a payment note through AI extraction, validation and human review in under a minute.", "video": "https://youtube.com/shorts/0YFakCzewPk?feature=share", "thumb": "./projects/order-to-cash/LinkedIn.png", "related": "P03"},
+
     { id: 'erp-tour', type: 'Product tour', duration: '2:11', title: 'From email to ERPNext sales order draft', description: 'See how AI extraction, approval and a one-penny discrepancy affect a two-fan order.', video: 'https://youtu.be/oC9EXls0Cv4', thumb: './projects/opportunity-to-order/hero.jpg', related: 'AI quoting' },
     { id: 'lead-recovery-agency', type: 'Agency walkthrough', duration: 'Short walkthrough', title: 'AI Lead Recovery & Booking for HighLevel agencies', description: 'A walkthrough of intake, booking, follow-up rules, and controlled tests for agencies that serve local businesses.', video: 'https://youtu.be/IDbfLEw6QUw', thumb: './projects/lead-recovery-booking/media/agency.jpg', related: 'AI Lead-to-Opportunity System' },
     { id: 'lead-recovery-service-business', type: 'Service-business walkthrough', duration: 'Short walkthrough', title: 'Keep quote requests moving while your team is on a job', description: 'See how AI intake, appointment booking, and follow-up checks handle a quote request.', video: 'https://youtu.be/sS4sKWWhOnU', thumb: './projects/lead-recovery-booking/media/service-business.jpg', related: 'AI Lead-to-Opportunity System' },
