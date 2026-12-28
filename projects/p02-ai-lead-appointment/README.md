@@ -1,6 +1,6 @@
 # P02 — AI Lead Qualification & Appointment Handoff
 
-**[View the visual case study — business problem, 49-second demo, verified tests, technical walkthrough, and collaboration link](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/p02-ai-lead-appointment/)**
+**[View the visual case study — business problem, 49-second demo, verified tests, technical walkthrough, and collaboration link](https://portfolio.gtmflow.co.uk/projects/p02-ai-lead-appointment/)**
 
 **Stack:** HighLevel Conversation AI · Live Chat · Workflows · Opportunities · Estimate Call Calendar · GitHub Pages  
 **Evidence reviewed:** 17–18 November 2026  
@@ -10,7 +10,7 @@
 
 Connect a qualified website enquiry to the **same** CRM contact, opportunity, appointment and follow-up process. A chat response or booking link alone does not prove that the CRM was updated correctly.
 
-[Open interactive chat test surface](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/demos/dublin-painting-ai-chat/) · [Portfolio](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/)
+[Open interactive chat test surface](https://portfolio.gtmflow.co.uk/demos/dublin-painting-ai-chat/) · [Portfolio](https://portfolio.gtmflow.co.uk/)
 
 ## Implemented flow
 

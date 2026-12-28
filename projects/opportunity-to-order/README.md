@@ -1,6 +1,6 @@
 # Opportunity to Order · ERPNext and OpenAI
 
-[Open the case study](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/opportunity-to-order/) · [Try the calculator](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/opportunity-to-order/#value)
+[Open the case study](https://portfolio.gtmflow.co.uk/projects/opportunity-to-order/) · [Try the calculator](https://portfolio.gtmflow.co.uk/projects/opportunity-to-order/#value)
 
 This folder contains a static public demonstration. The interactive price check uses two fixed purchase orders and cannot write to the business systems. All customer records in the demo are synthetic.
 

@@ -32,4 +32,4 @@ python app.py
 
 Open <http://127.0.0.1:8765>. See the [demo walkthrough](demo/DEMO.md), [setup and payload examples](demo/README.md), and [verification status](demo/STATUS.md).
 
-[Project page](https://mahdi-eqbal.github.io/revenue-systems-gtm-engineering-portfolio/projects/zoho-crm-integration/)
+[Project page](https://portfolio.gtmflow.co.uk/projects/zoho-crm-integration/)
