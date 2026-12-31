@@ -23,11 +23,15 @@
 
   $('#total-projects').textContent=data.projects.length+' projects';
   $('#total-videos').textContent=data.videos.length+' videos';
-  data.projects.forEach(p => {
+  // Keep the directory order and the shared catalog intact.
+  const priority = ['lead-recovery-booking','p1','crm-quality','zoho-lead-intake','rlm','erp-quoting','voice-gateway','p03-order-to-cash','p2','p3'];
+  const rank = id => priority.includes(id) ? priority.indexOf(id) : priority.length;
+  const projects = [...data.projects].sort((a,b) => rank(a.id) - rank(b.id));
+  projects.forEach((p, index) => {
     const isProduct = p.kind === 'product';
     const card = E('article','project ' + p.accent + (isProduct ? ' featured-product' : ''));
     const header = E('div','project-header');
-    append(header,E('span','project-num',p.number),E('span','',p.category));
+    append(header,E('span','project-num',String(index+1).padStart(2,'0')),E('span','',p.category));
     if (isProduct) header.append(E('span','product-status','PRODUCT IN DEVELOPMENT · SYNTHETIC DEMO'));
     card.dataset.group=p.group;
     const heading = E('h3','',p.title);
@@ -124,7 +128,7 @@
     $('#'+prefix+'-reset').onclick=()=>{expanded=false;menu.value='all';if(project)tool.value='all';update();};
     update();
   }
-  filter('work',data.projects,'#project-grid');
+  filter('work',projects,'#project-grid');
   filter('watch',data.videos,'#video-grid');
   const toggle = $('[data-menu]');
   const nav = $('[data-nav]');
