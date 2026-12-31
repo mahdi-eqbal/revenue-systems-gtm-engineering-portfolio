@@ -1,6 +1,6 @@
-# Revenue Systems & GTM Engineering Portfolio
+# Business Systems & AI Automation Portfolio
 
-I build systems that help sales teams decide which leads to pursue, who owns the next step and when a customer request is ready for an order. This portfolio follows those decisions from the first product signal through order approval, invoicing and settlement.
+I build workflows across purchasing, finance and revenue operations. Explore how [AI extracts purchase order details](https://portfolio.gtmflow.co.uk/projects/opportunity-to-order/), how ERPNext handles invoice allocations, and how sales teams qualify and route leads. These independent projects document test cases and implementation limits.
 
 **[P03 · Interactive Order to Cash case study](https://portfolio.gtmflow.co.uk/projects/order-to-cash/)** — A £342 receipt matches one invoice exactly. The customer instructed a £100 / £242 split. Try both allocations and see why the total receivable can look right while both invoice balances are wrong.
 
