@@ -53,3 +53,14 @@
 .expand-list{display:block;margin:30px auto 0;border:1px solid #6f9a92;border-radius:10px;padding:12px 24px;font:600 16px system-ui;color:#b9f4dc;background:#102e31;cursor:pointer}
 .expand-list:hover{background:#1d4746}.expand-list[hidden]{display:none}
 @media(min-width:801px) and (max-width:1000px){.wordmark small{display:none}.nav-list{gap:10px}}
+
+/* Homepage services */
+#services {padding-bottom:0}
+.services-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.services-grid a {grid-template-rows:auto auto 1fr auto;text-decoration:none}
+.services-grid em {font-size:14px;font-style:normal;color:var(--accent);padding-top:10px}
+.services-grid a:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+.secondary-case {padding-block:0 75px}
+.flow-foot {font-size:13px;flex-wrap:wrap;gap:8px}
+@media(min-width:901px){.hero{padding-block:76px}}
+@media(max-width:660px){.wordmark-name small{font-size:10px}}
