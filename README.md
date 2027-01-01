@@ -2,6 +2,10 @@
 
 I build workflows across purchasing, finance and revenue operations. Explore how [AI extracts purchase order details](https://portfolio.gtmflow.co.uk/projects/opportunity-to-order/), how ERPNext handles invoice allocations, and how sales teams qualify and route leads. These independent projects document test cases and implementation limits.
 
+**Need help with a workflow?** [Diagnose a failing automation](https://portfolio.gtmflow.co.uk/services/workflow-repair/) · [Connect two systems](https://portfolio.gtmflow.co.uk/services/api-integration/) · [Test an AI workflow](https://portfolio.gtmflow.co.uk/services/ai-workflows/)
+
+[Discuss a paid pilot or agency project](https://portfolio.gtmflow.co.uk/#contact). Share the tools involved, what happens now and the result you need. Please omit credentials and customer data.
+
 **[P03 · Interactive Order to Cash case study](https://portfolio.gtmflow.co.uk/projects/order-to-cash/)** — A £342 receipt matches one invoice exactly. The customer instructed a £100 / £242 split. Try both allocations and see why the total receivable can look right while both invoice balances are wrong.
 
 **Watch P03 on YouTube** · [Finance teams (1:38)](https://youtu.be/-kk_AoO9QhE) · [Agency partners (2:14)](https://youtu.be/B0h8HozGubQ) · [Engineering (5:30)](https://youtu.be/ApX3j1j1mL0) · [YouTube Short (0:57)](https://youtube.com/shorts/0YFakCzewPk?feature=share)
@@ -259,7 +263,7 @@ The portfolio is intended to demonstrate practical Revenue Systems and GTM Engin
 ## Contact
 
 - **GitHub:** [github.com/mahdi-eqbal](https://github.com/mahdi-eqbal)
-- **LinkedIn:** [linkedin.com/in/mahdi-eqbal-b50329296](https://www.linkedin.com/in/mahdi-eqbal)
+- **LinkedIn:** [linkedin.com/in/mahdi-eqbal](https://www.linkedin.com/in/mahdi-eqbal)
 - **Email:** [m.mahdi.eqbal@gmail.com](mailto:m.mahdi.eqbal@gmail.com)
 
 ---
